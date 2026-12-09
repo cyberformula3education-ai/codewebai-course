@@ -149,7 +149,7 @@ button.chip{min-height:36px}
 .ed .tb button{min-height:38px;padding:4px 12px;font-size:14px;background:#2A3260;border-color:#3A4580;color:#E6ECF7}
 .ed .tb .run{background:var(--c1);border-color:var(--c1);color:#04263D}
 .ed textarea{display:block;width:100%;border:0;border-radius:0;background:transparent;color:#E6ECF7;font-size:clamp(15px,1.4vw,18px);line-height:1.6;padding:16px;resize:vertical;min-height:140px;tab-size:4;white-space:pre}
-.con{border-top:1px solid #2A3260;background:#0E1228;padding:12px 16px;font:clamp(14px,1.3vw,17px)/1.6 "JetBrains Mono",monospace;min-height:64px;max-height:300px;overflow:auto;white-space:pre-wrap}
+.con{border-top:1px solid #2A3260;background:#0E1228;color:#E6ECF7;padding:12px 16px;font:clamp(14px,1.3vw,17px)/1.6 "JetBrains Mono",monospace;min-height:64px;max-height:300px;overflow:auto;white-space:pre-wrap}
 .con .ph{color:#5C6798}.con .er{color:#FF8FA0}.con .hint{color:#F5C542;font-family:Montserrat,sans-serif;font-size:15px}
 .con input{background:#1D2448;border:1px solid var(--c1);color:#7CF29A;padding:2px 8px;font-size:inherit;width:min(260px,60%);border-radius:6px}
 .con .inv{color:#7CF29A}
@@ -197,7 +197,7 @@ button.chip{min-height:36px}
 .ans.on{display:block}
 /* lesson 2 */
 .calc{display:grid;gap:6px;margin-top:12px}
-.calc>div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.3fr);gap:12px;align-items:center;padding:8px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.calc>div{display:grid;grid-template-columns:minmax(max-content,1fr) auto minmax(0,1.3fr);gap:12px;align-items:center;padding:8px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
 .calc code{font-size:clamp(16px,1.6vw,20px);white-space:nowrap}
 .calc .r{font:700 clamp(18px,1.8vw,24px) "JetBrains Mono",monospace;color:var(--c1t);text-align:right;min-width:3ch;white-space:nowrap}
 .calc .x{font-size:14px;color:var(--mut)}
@@ -316,7 +316,7 @@ button.chip{min-height:36px}
   <p class="lead" data-ru="★ — проектный урок, ▶ — урок уже готов. Нажми на любой урок.">★ — жоба сабағы, ▶ — сабақ дайын. Кез келген сабақты бас.</p>
   <div class="tl" id="tl"></div>
   <div class="tld card" id="tlDet" aria-live="polite"></div>
-  <p class="note" style="margin-top:10px" data-ru="Темы уроков 3–24 взяты из плана курса и уточняются по ходу подготовки.">3–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
+  <p class="note" style="margin-top:10px" data-ru="Темы уроков 4–24 взяты из плана курса и уточняются по ходу подготовки.">4–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
 </div>
 </section>
 
@@ -744,13 +744,198 @@ button.chip{min-height:36px}
       <label><input type="checkbox"><span data-ru="Число от пользователя: <code>int(input())</code>">Пайдаланушыдан сан: <code>int(input())</code></span></label>
       <label><input type="checkbox"><span data-ru="f-строки: <code>f&quot;{name}, у тебя {money} ₸&quot;</code>">f-жолдар: <code>f"{name}, сенде {money} ₸"</code></span></label>
     </div>
-    <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 3 · 7 декабря</b>.">Келесі сабақ: <b>3-сабақ · 7 желтоқсан</b>.</p>
+    <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 3 · 7 декабря</b> — «Развилки»: условия.">Келесі сабақ: <b>3-сабақ · 7 желтоқсан</b> — «Айырықтар»: шарттар.</p>
+    <button class="pri" data-goto="l3-1" data-ru="Открыть урок 3 →">3-сабақты ашу →</button>
   </div>
   <div class="card">
     <h3 data-ru="🏠 Домашнее задание: конвертер валют">🏠 Үй тапсырмасы: валюта конвертері</h3>
     <p data-ru="Напиши конвертер <b>тенге ↔ доллары</b>. Курс пользователь вводит сам (посмотри курс на сегодня).">Конвертер жаз: <b>теңге ↔ доллар</b>. Бағамды пайдаланушы өзі енгізеді (бүгінгі бағамды қарап ал).</p>
     <div class="ed" data-file="converter.py"></div>
     <p class="note" style="margin-top:10px" data-ru="⭐ Бонус: добавь обратную конвертацию $ → ₸ и округли ответ: <code>round(x, 2)</code>.">⭐ Бонус: кері айналдыруды ($ → ₸) қос және жауапты дөңгелекте: <code>round(x, 2)</code>.</p>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ================= LESSON 3 ================= -->
+<div class="deck" data-deck="l3" data-name="3-сабақ" data-name-ru="Урок 3">
+
+<section class="slide" data-title="3-сабақ · Айырықтар" data-title-ru="Урок 3 · Развилки">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em data-ru="Урок 3">3-сабақ</em><span data-ru="7 декабря · 50 минут">7 желтоқсан · 50 минут</span></div>
+    <h1 data-ru="Развилки 🔀">Айырықтар 🔀</h1>
+    <p class="lead" data-ru="Учим программу выбирать. Результат урока — <b>текстовый квест «Ночь в школе»</b>: 3 развилки и 4 концовки.">Бағдарламаны таңдау жасауға үйретеміз. Сабақтың нәтижесі — <b>«Мектептегі түн» мәтіндік квесі</b>: 3 айырық, 4 соң.</p>
+    <div class="card" style="margin-top:16px">
+      <h3 data-ru="Сегодня изучаем">Бүгін үйренеміз</h3>
+      <div class="chips"><span class="chip mono">if</span><span class="chip mono">elif</span><span class="chip mono">else</span><span class="chip mono">== != &lt; &gt; &lt;= &gt;=</span><span class="chip mono">and · or · not</span><span class="chip" data-ru="отступы">шегіністер</span></div>
+      <p class="note" style="margin:12px 0 0" data-ru="AI сегодня только объясняет одну ошибку — ошибку отступа (IndentationError).">AI бүгін тек бір қатені түсіндіреді — шегініс қатесін (IndentationError).</p>
+    </div>
+  </div>
+  <ol class="plan" data-plan="l3"></ol>
+</div>
+</section>
+
+<section class="slide" data-title="Қайталау" data-title-ru="Повторение" data-min="5" data-time="00–05" data-plan-kk="Қайталау және үй тапсырмасын тексеру" data-plan-ru="Повторение и проверка домашки">
+<div class="wrap">
+  <div class="kick"><em>00–05</em><span data-ru="разминка">жаттығу</span></div>
+  <h2 data-ru="Вспомним урок 2">2-сабақты еске түсірейік</h2>
+  <p class="lead" data-ru="Угадай, что выведет код. Потом 2–3 ученика показывают конвертер валют из домашки.">Код не шығаратынын болжа. Сосын 2–3 оқушы үй тапсырмасындағы валюта конвертерін көрсетеді.</p>
+  <div class="flip" data-flip="l3warm"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Салыстыру: True / False" data-title-ru="Сравнения: True / False" data-min="7" data-time="05–12" data-plan-kk="Салыстыру: == != < > → True / False" data-plan-ru="Сравнения: == != < > → True / False">
+<div class="wrap">
+  <div class="kick"><em>05–12</em><span data-ru="сравнения">салыстыру</span></div>
+  <h2 data-ru="Вопрос с ответом «да» или «нет»">«Иә» не «жоқ» деп жауап беретін сұрақ</h2>
+  <div class="g2">
+    <div>
+      <p class="lead" data-ru="Сравнение всегда даёт один из двух ответов: <code>True</code> (правда) или <code>False</code> (ложь). Это тип <code>bool</code>.">Салыстыру әрқашан екі жауаптың бірін береді: <code>True</code> (ақиқат) немесе <code>False</code> (жалған). Бұл — <code>bool</code> типі.</p>
+      <div class="calc">
+        <div><code>==</code><span class="r">5 == 5</span><span class="x" data-ru="равно (два знака!)">тең (екі белгі!)</span></div>
+        <div><code>!=</code><span class="r">5 != 3</span><span class="x" data-ru="не равно">тең емес</span></div>
+        <div><code>&gt;  &lt;</code><span class="r">7 &gt; 3</span><span class="x" data-ru="больше, меньше">үлкен, кіші</span></div>
+        <div><code>&gt;= &lt;=</code><span class="r">10 &gt;= 10</span><span class="x" data-ru="больше или равно, меньше или равно">үлкен немесе тең, кіші немесе тең</span></div>
+      </div>
+      <div class="ed" data-file="compare.py" style="margin-top:14px"></div>
+    </div>
+    <div class="game" data-sort="l3bool"></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="if / else — айырық" data-title-ru="if / else — развилка" data-min="8" data-time="12–20" data-plan-kk="if / else және шегіністер" data-plan-ru="if / else и отступы">
+<div class="wrap">
+  <div class="kick"><em>12–20</em>if / else</div>
+  <h2 data-ru="<code>if</code> / <code>else</code> — развилка на дороге"><code>if</code> / <code>else</code> — жолдағы айырық</h2>
+  <div class="g2">
+    <div class="game">
+      <h3 data-ru="🛒 Хватит денег?">🛒 Ақша жете ме?</h3>
+      <div class="sim"><label><span>money</span><output id="b1o"></output><input type="range" id="b1" min="0" max="10000" step="500" value="3000"></label></div>
+      <pre class="snip br" id="b1code"></pre>
+      <div class="con" style="border-radius:10px" id="b1out"></div>
+    </div>
+    <div>
+      <div class="card">
+        <h3 data-ru="📏 Отступ — это важно!">📏 Шегініс — маңызды!</h3>
+        <p data-ru="После <code>if ...:</code> ставим <b>двоеточие</b>. Всё, что выполняется внутри, сдвигаем на <b>4 пробела</b> (или Tab). Так Python понимает, какие строки «внутри» развилки."><code>if ...:</code> кейін <b>қос нүкте</b> қоямыз. Ішінде орындалатынның бәрін <b>4 бос орынға</b> (немесе Tab) жылжытамыз. Python солай қай жолдар айырықтың «ішінде» екенін түсінеді.</p>
+        <p class="note" style="margin:0" data-ru="Последняя строка без отступа выполняется всегда — при любом ответе.">Шегініссіз соңғы жол әрқашан орындалады — кез келген жауапта.</p>
+      </div>
+      <div class="ed" data-file="if_else.py" style="margin-top:12px"></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="elif — көп жол" data-title-ru="elif — много путей" data-min="6" data-time="20–26" data-plan-kk="elif — бірнеше жол" data-plan-ru="elif — несколько путей">
+<div class="wrap">
+  <div class="kick"><em>20–26</em>elif</div>
+  <h2 data-ru="<code>elif</code> — когда путей больше двух"><code>elif</code> — жол екеуден көп болса</h2>
+  <div class="g2">
+    <div class="game">
+      <h3 data-ru="🌡 Что надеть?">🌡 Не киеміз?</h3>
+      <div class="sim"><label><span>temp</span><output id="b2o"></output><input type="range" id="b2" min="-25" max="40" step="1" value="18"></label></div>
+      <pre class="snip br" id="b2code"></pre>
+      <div class="con" style="border-radius:10px" id="b2out"></div>
+    </div>
+    <div class="card">
+      <h3 data-ru="Как Python читает развилку">Python айырықты қалай оқиды</h3>
+      <p data-ru="1. Проверяет условия <b>сверху вниз</b>.<br>2. Находит <b>первое</b> <code>True</code> — выполняет только его блок.<br>3. Остальные условия <b>пропускает</b>.<br>4. Если ни одно не подошло — выполняет <code>else</code>.">1. Шарттарды <b>жоғарыдан төменге</b> тексереді.<br>2. <b>Бірінші</b> <code>True</code> табылса — тек соның блогын орындайды.<br>3. Қалған шарттарды <b>өткізіп жібереді</b>.<br>4. Ешқайсысы сәйкес келмесе — <code>else</code> орындалады.</p>
+      <p class="note" style="margin:0" data-ru="Подвигай ползунок: зелёным подсвечена ветка, которая сработала. Почему при 30° не срабатывает <code>temp &gt; 10</code>, хотя 30 больше 10?">Жүгірткіні жылжыт: жасылмен іске қосылған тармақ белгіленген. 30°-та неге <code>temp &gt; 10</code> орындалмайды, 30 10-нан үлкен ғой?</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="and / or / not" data-title-ru="and / or / not" data-min="5" data-time="26–31" data-plan-kk="and / or / not — логика" data-plan-ru="and / or / not — логика">
+<div class="wrap">
+  <div class="kick"><em>26–31</em><span data-ru="логика">логика</span></div>
+  <h2 data-ru="<code>and</code>, <code>or</code>, <code>not</code> — соединяем условия"><code>and</code>, <code>or</code>, <code>not</code> — шарттарды біріктіреміз</h2>
+  <div class="g2">
+    <div class="game">
+      <h3 data-ru="🎬 Пустят в кино?">🎬 Киноға кіргізе ме?</h3>
+      <div class="chk">
+        <label><input type="checkbox" id="lgT" checked><span><code>ticket</code> — <span data-ru="есть билет">билет бар</span></span></label>
+        <label><input type="checkbox" id="lgP"><span><code>parent</code> — <span data-ru="рядом взрослый">қасында ересек бар</span></span></label>
+      </div>
+      <div class="calc" id="lgOut"></div>
+    </div>
+    <div class="card">
+      <p data-ru="<code>and</code> — <b>и</b>: оба условия должны быть <code>True</code>.<br><code>or</code> — <b>или</b>: хватит одного <code>True</code>.<br><code>not</code> — <b>не</b>: переворачивает ответ."><code>and</code> — <b>және</b>: екі шарт та <code>True</code> болуы керек.<br><code>or</code> — <b>немесе</b>: бір <code>True</code> жеткілікті.<br><code>not</code> — <b>емес</b>: жауапты төңкереді.</p>
+      <pre class="snip" data-ru='if ticket and age >= 12:
+    print("Проходи!")'>if ticket and age >= 12:
+    print("Кір!")</pre>
+      <p class="note" style="margin:0" data-ru="Пример из жизни: «Пойду гулять, если сделал уроки <b>и</b> нет дождя».">Өмірден мысал: «Сабағымды бітірсем <b>және</b> жаңбыр жаумаса — серуенге шығамын».</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Шегініс қатесі + AI" data-title-ru="Ошибка отступа + AI" data-min="4" data-time="31–35" data-plan-kk="Шегініс қатесі: AI түсіндіреді" data-plan-ru="Ошибка отступа: объясняет AI">
+<div class="wrap">
+  <div class="kick"><em>31–35</em><span data-ru="AI объясняет">AI түсіндіреді</span></div>
+  <h2 data-ru="IndentationError 😱">IndentationError 😱</h2>
+  <div class="g2">
+    <div>
+      <div class="ed" data-file="indent_bug.py"></div>
+      <p class="note" style="margin-top:10px" data-ru="Запусти — увидишь ошибку. Потом добавь 4 пробела перед <code>print</code> и запусти ещё раз.">Іске қос — қатені көресің. Сосын <code>print</code> алдына 4 бос орын қойып, қайта іске қос.</p>
+    </div>
+    <div>
+      <p style="margin:0 0 6px" data-ru="Учитель отправляет AI:">Мұғалім AI-ға жібереді:</p>
+      <div class="prompt" id="p3" data-ru="Объясни 12-летнему ребёнку простыми словами эту ошибку Python и как её исправить:<br>IndentationError: expected an indented block after 'if' statement on line 2">Python-дағы мына қатені 12 жастағы балаға қарапайым сөзбен түсіндір және қалай түзетуге болатынын айт:<br>IndentationError: expected an indented block after 'if' statement on line 2</div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button data-copy="p3" data-ru="Копировать">Көшіру</button><button class="pri" data-toggle="a3" data-ru="Показать ответ AI">AI жауабын көрсету</button></div>
+      <div class="ans" id="a3" data-ru="<b>Пример ответа AI:</b> После <code>if</code> Python ждёт «внутренность» — строки, которые выполняются, только если условие правда. Он узнаёт их по отступу, как по абзацу в тетради. У тебя <code>print</code> стоит прямо под <code>if</code> без отступа, и Python не понимает, что он внутри. Исправление: поставь перед <code>print</code> 4 пробела (или Tab)."><b>AI жауабының мысалы:</b> <code>if</code>-тен кейін Python «ішкі бөлікті» күтеді — шарт ақиқат болғанда ғана орындалатын жолдарды. Оларды шегініс арқылы таниды, дәптердегі азат жол сияқты. Сенде <code>print</code> тура <code>if</code> астында, шегініссіз тұр, сондықтан Python оның ішінде екенін түсінбейді. Түзету: <code>print</code> алдына 4 бос орын (немесе Tab) қой.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Практика: Мектептегі түн" data-title-ru="Практика: Ночь в школе" data-min="11" data-time="35–46" data-plan-kk="Практика: «Мектептегі түн» квесі" data-plan-ru="Практика: квест «Ночь в школе»">
+<div class="wrap">
+  <div class="kick"><em>35–46</em><span data-ru="практика">практика</span></div>
+  <h2 data-ru="Квест «Ночь в школе» 🌙">«Мектептегі түн» квесі 🌙</h2>
+  <div class="g2">
+    <div class="game" id="quest"></div>
+    <div>
+      <div class="ed" data-file="night_school.py" data-h="340"></div>
+      <div class="chk" style="margin-top:12px">
+        <label><input type="checkbox"><span data-ru="Сначала пройди квест слева и найди все 4 концовки">Алдымен сол жақтағы квесті ойнап, 4 соңның бәрін тап</span></label>
+        <label><input type="checkbox"><span data-ru="Создай <code>night_school.py</code> и перепиши код руками"><code>night_school.py</code> жасап, кодты қолмен жаз</span></label>
+        <label><input type="checkbox"><span data-ru="Измени тексты на свои: своя школа, свои комнаты">Мәтіндерді өзгерт: өз мектебің, өз бөлмелерің</span></label>
+        <label><input type="checkbox"><span data-ru="⭐ Бонус: добавь <code>elif</code> — третий вариант выбора">⭐ Бонус: <code>elif</code> қос — таңдаудың үшінші нұсқасы</span></label>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Квиз" data-title-ru="Квиз" data-min="3" data-time="46–49" data-plan-kk="Квиз" data-plan-ru="Квиз">
+<div class="wrap" style="max-width:860px">
+  <div class="kick"><em>46–49</em><span data-ru="квиз">квиз</span></div>
+  <h2 data-ru="Быстрый квиз ⚡">Жылдам квиз ⚡</h2>
+  <div class="game" data-quiz="l3quiz"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Қорытынды және үй тапсырмасы" data-title-ru="Итоги и домашнее задание" data-min="1" data-time="49–50" data-plan-kk="Қорытынды, үй тапсырмасы" data-plan-ru="Итоги, домашка">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em>49–50</em><span data-ru="итоги">қорытынды</span></div>
+    <h2 data-ru="Что мы сегодня узнали">Бүгін не үйрендік</h2>
+    <div class="chk">
+      <label><input type="checkbox"><span data-ru="Сравнения дают <code>True</code> или <code>False</code>; равно — это <code>==</code>">Салыстыру <code>True</code> не <code>False</code> береді; тең — <code>==</code></span></label>
+      <label><input type="checkbox"><span data-ru="<code>if</code> / <code>elif</code> / <code>else</code>: срабатывает первая ветка с <code>True</code>"><code>if</code> / <code>elif</code> / <code>else</code>: бірінші <code>True</code> тармағы орындалады</span></label>
+      <label><input type="checkbox"><span data-ru="После <code>:</code> — отступ 4 пробела"><code>:</code> кейін — 4 бос орын шегініс</span></label>
+      <label><input type="checkbox"><span data-ru="<code>and</code> — оба, <code>or</code> — хотя бы одно, <code>not</code> — наоборот"><code>and</code> — екеуі де, <code>or</code> — ең болмаса біреуі, <code>not</code> — керісінше</span></label>
+    </div>
+    <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 4 · 9 декабря</b> — мини-игра.">Келесі сабақ: <b>4-сабақ · 9 желтоқсан</b> — мини-ойын.</p>
+  </div>
+  <div class="card">
+    <h3 data-ru="🏠 Домашнее задание: инвентарь">🏠 Үй тапсырмасы: инвентарь</h3>
+    <p data-ru="Добавь в свой квест <b>флаг</b> <code>has_key</code>. Если игрок нашёл ключ — концовка другая.">Квесіңе <code>has_key</code> <b>жалаушасын</b> қос. Ойыншы кілтті тапса — соңы басқа болады.</p>
+    <div class="ed" data-file="inventory.py" data-h="300"></div>
+    <p class="note" style="margin-top:10px" data-ru="⭐ Бонус: добавь второй предмет <code>has_torch</code> (фонарик) и концовку, для которой нужно <code>has_key and has_torch</code>.">⭐ Бонус: екінші зат <code>has_torch</code> (шам) қос және <code>has_key and has_torch</code> керек болатын соң жаса.</p>
   </div>
 </div>
 </section>
@@ -849,10 +1034,10 @@ R(()=>{
 });
 
 /* ---------- lessons & timeline ---------- */
-const READY={1:'l1',2:'l2'};
+const READY={1:'l1',2:'l2',3:'l3'};
 const BL=[[{kk:'Кодты қолмен',ru:'Код руками'},'1–6 · Python','var(--c1)'],[{kk:'Python-жоба және веб',ru:'Python-проект и веб'},'7–12 · HTML, CSS, JS','#3B74CB'],[{kk:'AI және Telegram-бот',ru:'AI и Telegram-бот'},'13–18 · LLM, API','var(--c2)'],[{kk:'Vibe coding және бітіру',ru:'Vibe coding и выпускной'},'19–24 · MVP, Demo Day','var(--c3)']];
 const T=[
-['Сәлем, код: print, input, айнымалы','Привет, код: print, input, переменные'],['Ақша санаймыз: типтер мен арифметика','Считаем деньги: типы и арифметика'],['Шарттар: if / else','Условия: if / else'],['Мини-ойын','Мини-игра'],['Циклдер мен тізімдер','Циклы и списки'],['Функциялар','Функции'],
+['Сәлем, код: print, input, айнымалы','Привет, код: print, input, переменные'],['Ақша санаймыз: типтер мен арифметика','Считаем деньги: типы и арифметика'],['Айырықтар: if / elif / else','Развилки: if / elif / else'],['Мини-ойын','Мини-игра'],['Циклдер мен тізімдер','Циклы и списки'],['Функциялар','Функции'],
 ['Сөздіктер','Словари'],['Квиз-бот','Квиз-бот'],['HTML + Copilot','HTML + Copilot'],['CSS: стиль','CSS: стили'],['JavaScript','JavaScript'],['Портфолио-сайт, GitHub Pages','Сайт-портфолио, GitHub Pages'],
 ['LLM қалай жұмыс істейді, Teachable Machine','Как работает LLM, Teachable Machine'],['Промптинг','Промптинг'],['Telegram-бот негіздері','Основы Telegram-бота'],['AI бар Telegram-бот','Telegram-бот с AI'],['API және fetch','API и fetch'],['Қателерді жөндеу','Отладка'],
 ['Техникалық тапсырма, vibe coding','ТЗ и vibe coding'],['Веб-қосымша','Веб-приложение'],['Итерациялар','Итерации'],['Тестілеу','Тестирование'],['MVP және қорғауға дайындық','MVP и подготовка к защите'],['Бітіру және Demo Day','Выпускной и Demo Day']
@@ -868,7 +1053,7 @@ R(()=>{
   $('#tl').innerHTML=BL.map((b,r)=>`<div class="row" style="--bc:${b[2]}"><h3>${L(b[0])}<small>${b[1]}</small></h3><div class="nodes">`+
     T.slice(r*6,r*6+6).map((t,j)=>{const n=r*6+j+1;return `<button class="nd${PROJ.includes(n)?' p':''}${READY[n]?' av':''}" data-n="${n}"><b>${n}</b>${esc(L(t))}</button>`}).join('')+'</div></div>').join('');
   tlShow(tlSel);
-  $('#lessonCards').innerHTML=[1,2,3].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
+  $('#lessonCards').innerHTML=[1,2,3,4].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
     return READY[n]?`<a class="lc" href="#${READY[n]}-1"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d}</small></a>`
     :`<div class="lc soon"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d} · ${L(UI.soon)}</small></div>`}).join('');
 });
@@ -1053,6 +1238,96 @@ dollars = tenge / rate
 print(f"{tenge} ₸ = {dollars} $")`}
 };
 
+Object.assign(CODE,{
+'compare.py':{kk:`age = 13
+print(age > 12)
+print(age == 13)
+print(age != 13)
+print("5" == 5)`,ru:`age = 13
+print(age > 12)
+print(age == 13)
+print(age != 13)
+print("5" == 5)`},
+'if_else.py':{kk:`age = int(input("Жасың нешеде? "))
+
+if age >= 12:
+    print("Бұл ойынды ойнауға болады ✅")
+else:
+    print("Әзірге ерте ⏳")
+
+print("Бағдарлама аяқталды")`,ru:`age = int(input("Сколько тебе лет? "))
+
+if age >= 12:
+    print("В эту игру можно играть ✅")
+else:
+    print("Пока рано ⏳")
+
+print("Программа завершена")`},
+'indent_bug.py':{kk:`age = 12
+if age >= 12:
+print("Кіруге болады")`,ru:`age = 12
+if age >= 12:
+print("Можно войти")`},
+'night_school.py':{kk:`print("🌙 МЕКТЕПТЕГІ ТҮН")
+print("Сен сыныпта ұйықтап қалдың. Қазір түн...")
+choice = input("1 — сыныпта қалу, 2 — дәлізге шығу: ")
+
+if choice == "1":
+    print("Таңертең күзетші тауып алды. Аман қалдың! (1-соң)")
+else:
+    door = input("1 — асхана, 2 — информатика: ")
+    if door == "1":
+        print("Асханада печенье таптың. Тәтті соң! (2-соң)")
+    else:
+        pc = input("1 — пароль енгізу, 2 — өшіру: ")
+        if pc == "1":
+            print("Экранда: «Есік ашық!» Сен құтылдың! (3-соң)")
+        else:
+            print("Жарық жанды — бұл түнгі сынақ еді! (4-соң)")`,ru:`print("🌙 НОЧЬ В ШКОЛЕ")
+print("Ты уснул в классе. Сейчас ночь...")
+choice = input("1 — остаться в классе, 2 — выйти в коридор: ")
+
+if choice == "1":
+    print("Утром тебя нашёл охранник. Ты цел! (концовка 1)")
+else:
+    door = input("1 — столовая, 2 — информатика: ")
+    if door == "1":
+        print("В столовой нашлось печенье. Сладкая концовка! (концовка 2)")
+    else:
+        pc = input("1 — ввести пароль, 2 — выключить: ")
+        if pc == "1":
+            print("На экране: «Дверь открыта!» Ты выбрался! (концовка 3)")
+        else:
+            print("Включился свет — это было испытание! (концовка 4)")`},
+'inventory.py':{kk:`has_key = False
+
+room = input("1 — асхана, 2 — кітапхана: ")
+if room == "1":
+    print("Тоңазытқыштың үстінде кілт жатыр! 🔑")
+    has_key = True
+else:
+    print("Кітапхана тыныш... ештеңе жоқ.")
+
+print("Сен шығатын есікке келдің.")
+if has_key:
+    print("Кілтпен есікті аштың. Жеңіс! 🏆")
+else:
+    print("Есік жабық... таңға дейін күтесің. 😴")`,ru:`has_key = False
+
+room = input("1 — столовая, 2 — библиотека: ")
+if room == "1":
+    print("На холодильнике лежит ключ! 🔑")
+    has_key = True
+else:
+    print("В библиотеке тихо... ничего нет.")
+
+print("Ты подошёл к выходу.")
+if has_key:
+    print("Открываешь дверь ключом. Победа! 🏆")
+else:
+    print("Дверь заперта... ждёшь до утра. 😴")`}
+});
+
 /* ---------- Python (Pyodide) ---------- */
 const PV='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
 let pyP=null,curCon=null;
@@ -1084,7 +1359,7 @@ $$('.ed[data-file]').forEach(ed=>{
   ed.innerHTML=`<div class="tb"><span>${esc(f)}</span><button class="rs" aria-label="reset">↺</button><button class="run"></button></div><textarea spellcheck="false"${ed.dataset.h?` style="min-height:${ed.dataset.h}px"`:''}></textarea><div class="con"></div>`;
   const ta=ed.querySelector('textarea'),box=ed.querySelector('.con'),con=makeCon(box);
   const ph=()=>{box.innerHTML=`<span class="ph">${esc(L(UI.ph))}</span>`};
-  R(()=>{ta.value=L(CODE[f]);ed.querySelector('.run').textContent=L(UI.run);ph()});
+  R(()=>{ta.value=L(CODE[f]);ta.rows=Math.min(ta.value.split('\n').length+1,16);ed.querySelector('.run').textContent=L(UI.run);ph()});
   ta.addEventListener('keydown',e=>{
     if(e.key==='Tab'){e.preventDefault();const a=ta.selectionStart;ta.setRangeText('    ',a,ta.selectionEnd,'end')}
     if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();run()}});
@@ -1144,6 +1419,7 @@ const FLIPS={
  l1print:[['print("5" + "5")','55',{kk:'жолдар жапсырылды',ru:'строки склеились'}],['print(5 + 5)','10',{kk:'сандар қосылды',ru:'числа сложились'}],['print("Ха" * 3)','ХаХаХа',{kk:'жол 3 рет қайталанды',ru:'строка повторилась 3 раза'}],['print("2 + 2")','2 + 2',{kk:'тырнақшадағы — жай мәтін',ru:'в кавычках — просто текст'}],['print(10 / 4)','2.5',{kk:'бөлу бөлшек береді',ru:'деление даёт дробь'}],['print("A", "B")','A B',{kk:'үтір — бос орын',ru:'запятая — пробел'}]],
  l2warm:[['print("3" + "4")','34',{kk:'екеуі де жол',ru:'обе — строки'}],['print(3 + 4)','7',{kk:'сандар қосылды',ru:'числа сложились'}],['x = 2\nx = 5\nprint(x)','5',{kk:'жаңа мән ескісін ауыстырды',ru:'новое значение заменило старое'}],['print("-" * 5)','-----',{kk:'жол 5 рет',ru:'строка 5 раз'}]]
 };
+FLIPS.l3warm=[['print(7 // 2)','3',{kk:'бүтін бөлігі',ru:'целая часть'}],['print(7 % 2)','1',{kk:'қалдық',ru:'остаток'}],['print(type(8 / 4))',"<class 'float'>",{kk:'/ әрқашан float',ru:'/ всегда float'}],['print(f"{3 * 4} ₸")','12 ₸',{kk:'жақшаның ішінде есептелді',ru:'посчиталось в скобках'}]];
 $$('[data-flip]').forEach(el=>{const F=FLIPS[el.dataset.flip];
   R(()=>{el.innerHTML=F.map((f,i)=>`<button data-i="${i}" style="white-space:pre-wrap">${esc(f[0])}<small>${lang==='ru'?'нажми →':'бас →'}</small></button>`).join('')});
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=F[+b.dataset.i];
@@ -1184,6 +1460,8 @@ const SORTS={
  l2types:{title:{kk:'🎮 Қай тип?',ru:'🎮 Какой тип?'},cats:[['i','int','pri'],['f','float','ind'],['s','str','mag']],
   items:[['1500','i',{kk:'Бүтін сан',ru:'Целое число'}],['3.14','f',{kk:'Нүктесі бар — float',ru:'Есть точка — float'}],['"1500"','s',{kk:'Тырнақшада — жол',ru:'В кавычках — строка'}],['1500.0','f',{kk:'.0 болса да — float',ru:'Даже с .0 — float'}],['"теңге"','s',{kk:'Мәтін',ru:'Текст'}],['-7','i',{kk:'Теріс бүтін сан — int',ru:'Отрицательное целое — int'}],['10 / 2','f',{kk:'/ әрқашан float береді: 5.0',ru:'/ всегда даёт float: 5.0'}],['10 // 2','i',{kk:'// бүтін береді: 5',ru:'// даёт целое: 5'}],['input()','s',{kk:'input() — әрқашан str',ru:'input() — всегда str'}],['int("25")','i',{kk:'int() санға айналдырды',ru:'int() превратил в число'}]]}
 };
+SORTS.l3bool={title:{kk:'🎮 True ма, False ма?',ru:'🎮 True или False?'},cats:[['t','True','pri'],['f','False','mag']],
+ items:[['5 > 3','t',{kk:'5 үлкен 3-тен',ru:'5 больше 3'}],['7 < 2','f',{kk:'7 кіші емес',ru:'7 не меньше 2'}],['10 >= 10','t',{kk:'тең болса да True',ru:'равно — тоже True'}],['3 != 3','f',{kk:'3 тең 3-ке, демек False',ru:'3 равно 3, значит False'}],['"5" == 5','f',{kk:'жол мен сан тең емес',ru:'строка и число не равны'}],['2 + 2 == 4','t',{kk:'алдымен есептейді: 4 == 4',ru:'сначала считает: 4 == 4'}],['"Ай" == "ай"','f',{kk:'бас әріп маңызды',ru:'регистр важен'}],['not True','f',{kk:'not төңкереді',ru:'not переворачивает'}],['5 > 3 and 2 > 4','f',{kk:'and: екеуі де керек',ru:'and: нужны оба'}],['5 > 3 or 2 > 4','t',{kk:'or: біреуі жеткілікті',ru:'or: хватит одного'}]]};
 $$('[data-sort]').forEach(el=>{const G=SORTS[el.dataset.sort];let i=0,sc=0,lock=false;
   const draw=()=>{const done=i>=G.items.length;
     el.innerHTML=`<h3>${L(G.title)}</h3><div class="big" style="font-size:clamp(32px,4.6vw,58px)">${done?`${sc} / ${G.items.length}`:esc(G.items[i][0])}</div>
@@ -1223,6 +1501,13 @@ const QUIZ={
   Q({kk:'Не шығады?',ru:'Что выведет?'},['{2 + 3} ₸','5 ₸','2 + 3 ₸'],1,{kk:'f-жолдағы жақшаның ішіндегісі есептеледі.',ru:'То, что в скобках f-строки, вычисляется.'},'print(f"{2 + 3} ₸")'),
   Q({kk:'Не шығады?',ru:'Что выведет?'},['123','15','Қате / Ошибка'],1,{kk:'<code>int("12")</code> = 12, 12 + 3 = 15.',ru:'<code>int("12")</code> = 12, 12 + 3 = 15.'},'print(int("12") + 3)')]}
 };
+QUIZ.l3quiz={q:[
+  Q({kk:'Не шығады?',ru:'Что выведет?'},['True','False','5'],0,{kk:'5 тең 5-ке.',ru:'5 равно 5.'},'print(5 == 5)'),
+  Q({kk:'«Тең емес» қалай жазылады?',ru:'Как записать «не равно»?'},['=/=','!=','<>'],1,{kk:'Python-да: <code>!=</code>',ru:'В Python: <code>!=</code>'}),
+  Q({kk:'Не шығады?',ru:'Что выведет?'},['A','B','C'],1,{kk:'7 > 10 — False, 7 > 5 — True, сондықтан B.',ru:'7 > 10 — False, 7 > 5 — True, поэтому B.'},'x = 7\nif x > 10:\n    print("A")\nelif x > 5:\n    print("B")\nelse:\n    print("C")'),
+  Q({kk:'<code>True and False</code> нәтижесі?',ru:'Результат <code>True and False</code>?'},['True','False'],1,{kk:'and үшін екеуі де True болуы керек.',ru:'Для and оба должны быть True.'}),
+  Q({kk:'<code>not (3 > 5)</code> нәтижесі?',ru:'Результат <code>not (3 > 5)</code>?'},['True','False'],0,{kk:'3 > 5 — False, not оны True етеді.',ru:'3 > 5 — False, not делает его True.'}),
+  Q({kk:'Бұл кодта не қате?',ru:'Что не так в этом коде?'},[{kk:'= орнына == керек',ru:'Нужно == вместо ='},{kk:'Қос нүкте артық',ru:'Лишнее двоеточие'},{kk:'Бәрі дұрыс',ru:'Всё правильно'}],0,{kk:'<code>=</code> — мән салу, <code>==</code> — салыстыру.',ru:'<code>=</code> — присваивание, <code>==</code> — сравнение.'},'if x = 5:\n    print("бес")')]};
 $$('[data-quiz]').forEach(el=>{const G=QUIZ[el.dataset.quiz];let i=0,sc=0;
   const head=()=>G.title?`<h3>${L(G.title)}</h3>`:'';
   const draw=()=>{const N=G.q.length;
@@ -1274,6 +1559,65 @@ function upd(){const p=+$('#sP').value,w=+$('#sW').value,q=Math.floor(p/w),r=p%w
   $('#sRes').innerHTML=lang==='ru'?`Нужно <b>${total}</b> ${total%10===1&&total%100!==11?'неделя':(total%10>=2&&total%10<=4&&(total%100<10||total%100>=20))?'недели':'недель'}: ${q} полных${r?` + ещё одна для остатка ${nf(r)} ₸`:''}.${total>show?' (показано 120)':''}`
     :`Барлығы <b>${total}</b> апта: ${q} толық апта${r?` + қалған ${nf(r)} ₸ үшін тағы бір апта`:''}.${total>show?' (120 көрсетілген)':''}`;}
 ['#sP','#sW'].forEach(s=>$(s).addEventListener('input',upd));R(upd);
+}
+
+/* ---------- lesson 3 components ---------- */
+{
+const B=v=>v?'True':'False';
+function branch(id,cfg){
+  const draw=()=>{const v=+$('#'+id).value;$('#'+id+'o').textContent=cfg.fmt(v);
+    let hit=-1;cfg.br.forEach((b,i)=>{if(hit<0&&(b.t?b.t(v):true))hit=i});
+    let html=`${cfg.name} = ${v}\n`;
+    cfg.br.forEach((b,i)=>{const checked=i<=hit,res=b.t?b.t(v):null;
+      const col=i===hit?'#5EE29A':checked?'#FF8FA0':'#5C6798';
+      html+=`<span style="color:${col}">${esc(b.h)}</span>${b.t&&checked?`<span style="color:#7B86B8">   # ${esc(b.s(v))} → ${B(res)}</span>`:''}\n`;
+      html+=`<span style="color:${i===hit?'#E6ECF7':'#5C6798'}">    print("${esc(L(b.p))}")</span>\n`});
+    if(cfg.after)html+=`<span style="color:#E6ECF7">${esc(L(cfg.after))}</span>`;
+    $('#'+id+'code').innerHTML=html;
+    $('#'+id+'out').innerHTML=`<div>${esc(L(cfg.br[hit].p))}</div>`+(cfg.afterOut?`<div>${esc(L(cfg.afterOut))}</div>`:'');};
+  $('#'+id).addEventListener('input',draw);R(draw);
+}
+branch('b1',{name:'money',fmt:v=>v+' ₸',
+  br:[{h:'if money >= 5000:',t:v=>v>=5000,s:v=>`${v} >= 5000`,p:{kk:'Наушник сатып аласың! 🎧',ru:'Покупаешь наушники! 🎧'}},{h:'else:',p:{kk:'Тағы жинау керек 🐷',ru:'Нужно ещё копить 🐷'}}],
+  after:{kk:'print("Дүкеннен шықтың")',ru:'print("Ты вышел из магазина")'},afterOut:{kk:'Дүкеннен шықтың',ru:'Ты вышел из магазина'}});
+branch('b2',{name:'temp',fmt:v=>v+'°',
+  br:[{h:'if temp > 25:',t:v=>v>25,s:v=>`${v} > 25`,p:{kk:'Ыстық — футболка 👕',ru:'Жарко — футболка 👕'}},
+      {h:'elif temp > 10:',t:v=>v>10,s:v=>`${v} > 10`,p:{kk:'Жылы — жейде 👔',ru:'Тепло — кофта 👔'}},
+      {h:'elif temp > 0:',t:v=>v>0,s:v=>`${v} > 0`,p:{kk:'Салқын — куртка 🧥',ru:'Прохладно — куртка 🧥'}},
+      {h:'else:',p:{kk:'Аяз — тон мен бөрік! 🧣',ru:'Мороз — шуба и шапка! 🧣'}}]});
+
+/* logic */
+function lg(){const t=$('#lgT').checked,p=$('#lgP').checked;
+  const rows=[['ticket and parent',t&&p,{kk:'екеуі де керек',ru:'нужны оба'}],['ticket or parent',t||p,{kk:'біреуі жеткілікті',ru:'хватит одного'}],['not ticket',!t,{kk:'билет жоқ па?',ru:'билета нет?'}]];
+  $('#lgOut').innerHTML=rows.map(r=>`<div><code>${r[0]}</code><span class="r" style="color:${r[1]?'var(--ok)':'var(--bad)'}">${B(r[1])}</span><span class="x">${L(r[2])}</span></div>`).join('')}
+['#lgT','#lgP'].forEach(s=>$(s).addEventListener('change',lg));R(lg);
+
+/* quest */
+const QN={
+ start:{t:{kk:'Сен сыныпта ұйықтап қалдың. Оянсаң — түн, мектеп бос, дәліз қараңғы...',ru:'Ты уснул в классе. Проснулся — ночь, школа пустая, коридор тёмный...'},
+   code:'choice = input(...)',c:[[{kk:'Сыныпта қалу',ru:'Остаться в классе'},'e1','if choice == "1":'],[{kk:'Дәлізге шығу',ru:'Выйти в коридор'},'hall','else:']]},
+ hall:{t:{kk:'Дәлізде екі есік. Біреуінен тамақтың иісі шығады, екіншісінен — компьютердің жарығы.',ru:'В коридоре две двери. Из одной пахнет едой, из другой светится компьютер.'},
+   code:'door = input(...)',c:[[{kk:'Асхана',ru:'Столовая'},'e2','if door == "1":'],[{kk:'Информатика кабинеті',ru:'Кабинет информатики'},'pc','else:']]},
+ pc:{t:{kk:'Компьютер жанып тұр. Экранда: «Пароль енгізіңіз». Не істейсің?',ru:'Компьютер включён. На экране: «Введите пароль». Что делаешь?'},
+   code:'pc = input(...)',c:[[{kk:'Пароль енгізу: python',ru:'Ввести пароль: python'},'e3','if pc == "1":'],[{kk:'Компьютерді өшіру',ru:'Выключить компьютер'},'e4','else:']]},
+ e1:{end:1,t:{kk:'Таңертең күзетші сені тауып алды. Аздап ұят, бірақ аман-есенсің! 😅',ru:'Утром тебя нашёл охранник. Немного стыдно, зато цел и невредим! 😅'}},
+ e2:{end:2,t:{kk:'Асханада печенье таптың да, таңға дейін жедің. Тәтті соң! 🍪',ru:'В столовой ты нашёл печенье и ел его до утра. Сладкая концовка! 🍪'}},
+ e3:{end:3,t:{kk:'Экранда: «Есік ашық!» Сен мектептен шықтың. Хакер-жеңіс! 💻',ru:'На экране: «Дверь открыта!» Ты выбрался из школы. Победа хакера! 💻'}},
+ e4:{end:4,t:{kk:'Жарық кенет жанды — бұл түнгі сынақ еді, сен өттің! Құпия соң 🌟',ru:'Вдруг включился свет — это было ночное испытание, и ты его прошёл! Секретная концовка 🌟'}}
+};
+let node='start',path=[];const found=new Set();
+function qDraw(){const n=QN[node],el=$('#quest');
+  const badge=[1,2,3,4].map(i=>`<span class="chip" style="${found.has(i)?'background:var(--grad);color:#fff;border-color:transparent':''}">${found.has(i)?'★':'☆'} ${i}</span>`).join('');
+  el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">🌙 ${lang==='ru'?'Ночь в школе':'Мектептегі түн'}</h3><div class="chips">${badge}</div></div>
+   <div class="snip" style="font-family:Montserrat,sans-serif;font-size:clamp(17px,1.6vw,20px);line-height:1.5;margin-top:12px">${esc(L(n.t))}</div>
+   ${n.end?`<p class="lead" style="color:var(--ok);margin:8px 0">${lang==='ru'?'Концовка':'Соң'} ${n.end} / 4 ${found.size===4?(lang==='ru'?'— ты нашёл все концовки! 🏆':'— барлық соңды таптың! 🏆'):''}</p><button class="pri" id="qRe">${lang==='ru'?'↺ Сыграть ещё':'↺ Қайта ойнау'}</button>`
+   :`<p class="note mono" style="margin:6px 0">${esc(n.code)}</p><div class="opts">${n.c.map((c,i)=>`<button data-q="${i}"><b>${i+1}</b> — ${esc(L(c[0]))} <span class="note mono" style="float:right">${esc(c[2])}</span></button>`).join('')}</div>`}
+   <p class="note" style="margin:12px 0 0">${lang==='ru'?'Путь':'Жол'}: ${['▶'].concat(path).join(' → ')}</p>`;
+}
+$('#quest').addEventListener('click',e=>{const b=e.target.closest('[data-q]');
+  if(b){const nx=QN[node].c[+b.dataset.q][1];path.push(+b.dataset.q+1);node=nx;if(QN[node].end)found.add(QN[node].end);qDraw();return}
+  if(e.target.closest('#qRe')){node='start';path=[];qDraw()}});
+R(qDraw);
 }
 
 /* ---------- language switch & start ---------- */
