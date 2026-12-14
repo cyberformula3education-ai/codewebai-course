@@ -318,7 +318,7 @@ button.chip{min-height:36px}
   <p class="lead" data-ru="★ — проектный урок, ▶ — урок уже готов. Нажми на любой урок.">★ — жоба сабағы, ▶ — сабақ дайын. Кез келген сабақты бас.</p>
   <div class="tl" id="tl"></div>
   <div class="tld card" id="tlDet" aria-live="polite"></div>
-  <p class="note" style="margin-top:10px" data-ru="Темы уроков 5–24 взяты из плана курса и уточняются по ходу подготовки.">5–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
+  <p class="note" style="margin-top:10px" data-ru="Темы уроков 6–24 взяты из плана курса и уточняются по ходу подготовки.">6–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
 </div>
 </section>
 
@@ -1115,13 +1115,214 @@ while n &gt; 0:
       <label><input type="checkbox"><span data-ru="Счётчик: <code>attempts = attempts + 1</code>; выход: <code>break</code>">Санағыш: <code>attempts = attempts + 1</code>; шығу: <code>break</code></span></label>
       <label><input type="checkbox"><span data-ru="<code>random.randint(1, 100)</code> — случайное число, края включены"><code>random.randint(1, 100)</code> — кездейсоқ сан, шеттері кіреді</span></label>
     </div>
-    <p class="lead" style="margin-top:14px" data-ru="🏆 Первая мини-игра курса готова! Следующий урок: <b>Урок 5 · 14 декабря</b>.">🏆 Курстың алғашқы мини-ойыны дайын! Келесі сабақ: <b>5-сабақ · 14 желтоқсан</b>.</p>
+    <p class="lead" style="margin-top:14px" data-ru="🏆 Первая мини-игра курса готова! Следующий урок: <b>Урок 5 · 14 декабря</b> — «Списки и повторы».">🏆 Курстың алғашқы мини-ойыны дайын! Келесі сабақ: <b>5-сабақ · 14 желтоқсан</b> — «Тізімдер мен қайталау».</p>
+    <button class="pri" data-goto="l5-1" data-ru="Открыть урок 5 →">5-сабақты ашу →</button>
   </div>
   <div class="card">
     <h3 data-ru="🏠 Домашнее задание: уровни сложности">🏠 Үй тапсырмасы: қиындық деңгейлері</h3>
     <p data-ru="В начале игры спроси уровень. От него зависит диапазон и число попыток:<br>1 — 1…50, 10 попыток · 2 — 1…100, 7 попыток · 3 — 1…1000, 10 попыток.">Ойынның басында деңгейді сұра. Соған байланысты ауқым мен әрекет саны өзгереді:<br>1 — 1…50, 10 әрекет · 2 — 1…100, 7 әрекет · 3 — 1…1000, 10 әрекет.</p>
     <div class="ed" data-file="levels.py" data-h="320"></div>
     <p class="note" style="margin-top:10px" data-ru="⭐ Бонус: добавь уровень «Безумный» — 1…10000 и 14 попыток. Хватит ли попыток при умной стратегии?">⭐ Бонус: «Ессіз» деңгейін қос — 1…10000 және 14 әрекет. Ақылды стратегиямен әрекет жете ме?</p>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ================= LESSON 5 ================= -->
+<div class="deck" data-deck="l5" data-name="5-сабақ" data-name-ru="Урок 5">
+
+<section class="slide" data-title="5-сабақ · Тізімдер мен қайталау" data-title-ru="Урок 5 · Списки и повторы">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em data-ru="Урок 5">5-сабақ</em><span data-ru="14 декабря · 50 минут">14 желтоқсан · 50 минут</span></div>
+    <h1 data-ru="Списки и повторы 📋">Тізімдер мен қайталау 📋</h1>
+    <p class="lead" data-ru="Храним много значений в одной переменной и обходим их циклом <code>for</code>. Результат урока — <b>генератор случайных фраз</b> для нашего класса.">Бір айнымалыда көп мән сақтаймыз және оларды <code>for</code> циклымен аралаймыз. Сабақтың нәтижесі — сыныбымызға арналған <b>кездейсоқ фразалар генераторы</b>.</p>
+    <div class="card" style="margin-top:16px">
+      <h3 data-ru="Сегодня изучаем">Бүгін үйренеміз</h3>
+      <div class="chips"><span class="chip mono">[ ]</span><span class="chip mono">list[0]</span><span class="chip mono">append</span><span class="chip mono">len</span><span class="chip mono">in</span><span class="chip mono">for</span><span class="chip mono">range</span><span class="chip mono">random.choice</span></div>
+      <p class="note" style="margin:12px 0 0" data-ru="AI сегодня только объясняет: чем <code>for</code> отличается от <code>while</code>.">AI бүгін тек түсіндіреді: <code>for</code> пен <code>while</code> айырмасы неде.</p>
+    </div>
+  </div>
+  <ol class="plan" data-plan="l5"></ol>
+</div>
+</section>
+
+<section class="slide" data-title="Қайталау" data-title-ru="Повторение" data-min="5" data-time="00–05" data-plan-kk="Қайталау және үй тапсырмасын тексеру" data-plan-ru="Повторение и проверка домашки">
+<div class="wrap">
+  <div class="kick"><em>00–05</em><span data-ru="разминка">жаттығу</span></div>
+  <h2 data-ru="Вспомним урок 4">4-сабақты еске түсірейік</h2>
+  <p class="lead" data-ru="Угадай, что выведет код. Потом 2–3 ученика показывают игру с уровнями сложности.">Код не шығаратынын болжа. Сосын 2–3 оқушы қиындық деңгейлері бар ойынын көрсетеді.</p>
+  <div class="flip" data-flip="l5warm"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Тізім және индекс" data-title-ru="Список и индекс" data-min="7" data-time="05–12" data-plan-kk="Тізім және индекс" data-plan-ru="Список и индекс">
+<div class="wrap">
+  <div class="kick"><em>05–12</em><span data-ru="списки">тізімдер</span></div>
+  <h2 data-ru="Список — поезд из вагонов 🚃">Тізім — вагондардан құралған пойыз 🚃</h2>
+  <p class="lead" data-ru="Список хранит много значений по порядку. У каждого вагона есть номер — <b>индекс</b>. Счёт начинается с <b>нуля</b>!">Тізім көп мәнді ретімен сақтайды. Әр вагонның нөмірі бар — <b>индекс</b>. Санау <b>нөлден</b> басталады!</p>
+  <div class="game">
+    <div id="train" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px;font:20px 'JetBrains Mono',monospace">
+      students[<input id="ixIn" type="number" value="0" style="width:90px" aria-label="index">]
+      <button class="chip" data-ix="0">0</button><button class="chip" data-ix="2">2</button><button class="chip" data-ix="4">4</button><button class="chip" data-ix="-1">-1</button><button class="chip" data-ix="5">5</button>
+      <span style="flex:1"></span><span class="score" id="ixLen"></span>
+    </div>
+    <div class="con" style="border-radius:10px;margin-top:10px" id="ixOut"></div>
+  </div>
+  <div class="ed" data-file="students.py" style="margin-top:16px"></div>
+</div>
+</section>
+
+<section class="slide" data-title="append, len, in" data-title-ru="append, len, in" data-min="6" data-time="12–18" data-plan-kk="append, len, in — тізіммен жұмыс" data-plan-ru="append, len, in — работа со списком">
+<div class="wrap">
+  <div class="kick"><em>12–18</em>append · len · in</div>
+  <h2 data-ru="Добавляем, считаем, ищем">Қосамыз, санаймыз, іздейміз</h2>
+  <div class="g2">
+    <div class="game">
+      <h3 data-ru="🎮 Мой список игр">🎮 Менің ойындар тізімім</h3>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><input id="loIn" placeholder="Brawl Stars" style="flex:1;min-width:160px" aria-label="game"><button class="pri" id="loAdd">append</button><button id="loIn2">in ?</button><button id="loRe" aria-label="reset">↺</button></div>
+      <div class="err" id="loErr"></div>
+      <div id="loList" style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"></div>
+      <pre class="snip" id="loCode"></pre>
+    </div>
+    <div>
+      <div class="card">
+        <p style="margin:0" data-ru="<code>games.append(&quot;FIFA&quot;)</code> — добавить в <b>конец</b> списка.<br><code>len(games)</code> — сколько элементов (длина).<br><code>&quot;FIFA&quot; in games</code> — есть ли в списке? Ответ <code>True</code> / <code>False</code>."><code>games.append("FIFA")</code> — тізімнің <b>соңына</b> қосу.<br><code>len(games)</code> — неше элемент бар (ұзындығы).<br><code>"FIFA" in games</code> — тізімде бар ма? Жауабы <code>True</code> / <code>False</code>.</p>
+      </div>
+      <div class="ed" data-file="list_ops.py" style="margin-top:12px"></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="for және range" data-title-ru="for и range" data-min="7" data-time="18–25" data-plan-kk="for және range" data-plan-ru="for и range">
+<div class="wrap">
+  <div class="kick"><em>18–25</em>for · range</div>
+  <h2 data-ru="<code>for</code> — пройти по каждому"><code>for</code> — әрқайсысын аралап шық</h2>
+  <div class="g2">
+    <div>
+      <div class="ed">
+        <div class="tb"><span>for name in students</span><button id="fgo" class="run" data-ru="▶ Показать">▶ Көрсету</button></div>
+        <pre class="snip" id="fcode5" style="margin:0;border-radius:0;background:transparent"></pre>
+        <div class="con" id="fout5"></div>
+      </div>
+      <p class="note" style="margin-top:10px" data-ru="<code>for</code> сам берёт следующий вагон и сам останавливается в конце списка. Никакого счётчика и <code>break</code> не нужно."><code>for</code> келесі вагонды өзі алады және тізімнің соңында өзі тоқтайды. Санағыш та, <code>break</code> те керек емес.</p>
+      <div class="ed" data-file="for_loop.py" style="margin-top:12px"></div>
+    </div>
+    <div class="game sim">
+      <h3 data-ru="🔢 Конструктор range()">🔢 range() конструкторы</h3>
+      <label><span>start</span><output id="rAo"></output><input type="range" id="rA" min="0" max="10" step="1" value="1"></label>
+      <label><span>stop</span><output id="rBo"></output><input type="range" id="rB" min="0" max="25" step="1" value="11"></label>
+      <label><span>step</span><output id="rCo"></output><input type="range" id="rC" min="1" max="5" step="1" value="2"></label>
+      <pre class="snip" id="rCode"></pre>
+      <div id="rBoxes" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+      <p class="note" style="margin:10px 0 0" data-ru="Внимание: <b>stop не входит</b>! <code>range(1, 6)</code> — это 1, 2, 3, 4, 5.">Назар аудар: <b>stop кірмейді</b>! <code>range(1, 6)</code> — бұл 1, 2, 3, 4, 5.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="for пен while айырмасы + AI" data-title-ru="for или while + AI" data-min="4" data-time="25–29" data-plan-kk="for пен while айырмасы: AI түсіндіреді" data-plan-ru="for или while: объясняет AI">
+<div class="wrap">
+  <div class="kick"><em>25–29</em><span data-ru="AI объясняет">AI түсіндіреді</span></div>
+  <h2 data-ru="<code>for</code> или <code>while</code>? 🤔"><code>for</code> ма, <code>while</code> ма? 🤔</h2>
+  <div class="g2">
+    <div>
+      <p style="margin:0 0 6px" data-ru="Учитель спрашивает AI:">Мұғалім AI-дан сұрайды:</p>
+      <div class="prompt" id="p5" data-ru="Объясни 12-летнему ребёнку на примере из жизни, чем в Python цикл for отличается от while и когда какой выбирать. Коротко.">Python-да for циклы while-дан немен ерекшеленетінін және қашан қайсысын таңдау керектігін 12 жастағы балаға өмірден мысал келтіріп түсіндір. Қысқаша.</div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button data-copy="p5" data-ru="Копировать">Көшіру</button><button class="pri" data-toggle="a5" data-ru="Показать ответ AI">AI жауабын көрсету</button></div>
+      <div class="ans" id="a5" data-ru="<b>Пример ответа AI:</b> Представь, что ты раздаёшь конфеты. Если у тебя список из 5 друзей, ты идёшь по нему: каждому по конфете — и всё, конец списка. Это <code>for</code>: заранее известно, <b>по чему</b> идём. А если ты ешь конфеты, <b>пока</b> мама не позовёт ужинать, ты не знаешь, сколько их будет. Это <code>while</code>: повторяем, пока условие правда. Правило: знаешь список или количество — <code>for</code>; ждёшь события — <code>while</code>."><b>AI жауабының мысалы:</b> Елестет: сен кәмпит таратып жүрсің. Егер 5 досыңның тізімі болса, соны бойлап жүресің: әрқайсысына бір кәмпиттен — тізім бітті, болды. Бұл — <code>for</code>: <b>нені аралайтынымыз</b> алдын ала белгілі. Ал егер анаң кешкі асқа шақырғанша кәмпит жей берсең, олардың қанша болатынын білмейсің. Бұл — <code>while</code>: шарт ақиқат болғанша қайталаймыз. Ереже: тізім не сан белгілі болса — <code>for</code>; бір оқиғаны күтсең — <code>while</code>.</div>
+      <div class="g4" style="grid-template-columns:1fr 1fr;gap:10px;margin-top:14px">
+        <pre class="snip" style="margin:0">for i in range(3):
+    print(i)</pre>
+        <pre class="snip" style="margin:0">i = 0
+while i &lt; 3:
+    print(i)
+    i = i + 1</pre>
+      </div>
+      <p class="note" data-ru="Оба кода печатают 0, 1, 2. Какой короче и где меньше шансов на бесконечный цикл?">Екі код та 0, 1, 2 шығарады. Қайсысы қысқа және қайсысында шексіз цикл қаупі аз?</p>
+    </div>
+    <div class="game" data-sort="l5fw"></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="random.choice" data-title-ru="random.choice" data-min="5" data-time="29–34" data-plan-kk="random.choice — кездейсоқ таңдау" data-plan-ru="random.choice — случайный выбор">
+<div class="wrap">
+  <div class="kick"><em>29–34</em>random.choice</div>
+  <h2 data-ru="Кто идёт к доске? 🎯">Тақтаға кім шығады? 🎯</h2>
+  <div class="g2">
+    <div class="game">
+      <div class="who" id="chWho" style="min-height:2.2em">?</div>
+      <button class="pri" id="chGo" style="width:100%" data-ru="random.choice(students) 🎲">random.choice(students) 🎲</button>
+      <div class="chips" id="chHist" style="margin-top:12px"></div>
+    </div>
+    <div>
+      <p class="lead" data-ru="<code>random.choice(список)</code> вытаскивает <b>один случайный элемент</b> — как бумажку из шапки. <code>randint</code> даёт число, а <code>choice</code> — что угодно из списка."><code>random.choice(тізім)</code> <b>бір кездейсоқ элементті</b> суырып алады — қалпақтан қағаз суырғандай. <code>randint</code> сан береді, ал <code>choice</code> — тізімнен кез келген нәрсені.</p>
+      <div class="ed" data-file="choice.py"></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Практика: фразалар генераторы" data-title-ru="Практика: генератор фраз" data-min="12" data-time="34–46" data-plan-kk="Практика: тапсырмалар генераторы және ТОП-5" data-plan-ru="Практика: генератор заданий и ТОП-5">
+<div class="wrap">
+  <div class="kick"><em>34–46</em><span data-ru="практика">практика</span></div>
+  <h2 data-ru="Генератор заданий из трёх списков 🎰">Үш тізімнен тапсырмалар генераторы 🎰</h2>
+  <div class="g2">
+    <div>
+      <div class="game">
+        <div id="slot" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"></div>
+        <button class="pri" id="slotGo" style="width:100%;margin-top:12px" data-ru="Крутить 🎰">Айналдыр 🎰</button>
+        <div class="big" id="slotOut" style="font:700 clamp(20px,2.2vw,28px)/1.35 Montserrat,sans-serif;padding:18px"></div>
+      </div>
+      <div class="game" style="margin-top:14px">
+        <h3 data-ru="🏆 Рейтинг: ТОП-5 любимых игр">🏆 Рейтинг: ТОП-5 сүйікті ойын</h3>
+        <div id="top5" style="display:grid;gap:6px"></div>
+        <pre class="snip" id="top5code"></pre>
+      </div>
+    </div>
+    <div>
+      <div class="ed" data-file="phrases.py" data-h="300"></div>
+      <div class="ed" data-file="top5.py" style="margin-top:12px"></div>
+      <div class="chk" style="margin-top:12px">
+        <label><input type="checkbox"><span data-ru="Напиши <code>phrases.py</code> руками и запусти 5 раз">Қолмен <code>phrases.py</code> жазып, 5 рет іске қос</span></label>
+        <label><input type="checkbox"><span data-ru="Добавь по 2 своих варианта в каждый список">Әр тізімге өз 2 нұсқаңды қос</span></label>
+        <label><input type="checkbox"><span data-ru="Сделай <code>top5.py</code> со своими играми">Өз ойындарыңмен <code>top5.py</code> жаса</span></label>
+        <label><input type="checkbox"><span data-ru="⭐ Бонус: <code>for</code> + <code>range(3)</code> — сразу 3 задания">⭐ Бонус: <code>for</code> + <code>range(3)</code> — бірден 3 тапсырма</span></label>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Квиз" data-title-ru="Квиз" data-min="3" data-time="46–49" data-plan-kk="Квиз" data-plan-ru="Квиз">
+<div class="wrap" style="max-width:860px">
+  <div class="kick"><em>46–49</em><span data-ru="квиз">квиз</span></div>
+  <h2 data-ru="Быстрый квиз ⚡">Жылдам квиз ⚡</h2>
+  <div class="game" data-quiz="l5quiz"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Қорытынды және үй тапсырмасы" data-title-ru="Итоги и домашнее задание" data-min="1" data-time="49–50" data-plan-kk="Қорытынды, үй тапсырмасы" data-plan-ru="Итоги, домашка">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em>49–50</em><span data-ru="итоги">қорытынды</span></div>
+    <h2 data-ru="Что мы сегодня узнали">Бүгін не үйрендік</h2>
+    <div class="chk">
+      <label><input type="checkbox"><span data-ru="Список <code>[ ]</code>, индекс с нуля, <code>[-1]</code> — последний">Тізім <code>[ ]</code>, индекс нөлден, <code>[-1]</code> — соңғысы</span></label>
+      <label><input type="checkbox"><span data-ru="<code>append</code> — добавить, <code>len</code> — длина, <code>in</code> — есть ли"><code>append</code> — қосу, <code>len</code> — ұзындық, <code>in</code> — бар ма</span></label>
+      <label><input type="checkbox"><span data-ru="<code>for</code> — по списку или <code>range</code>; <code>while</code> — пока условие"><code>for</code> — тізім не <code>range</code> бойынша; <code>while</code> — шарт ақиқат болғанша</span></label>
+      <label><input type="checkbox"><span data-ru="<code>random.choice</code> — случайный элемент списка"><code>random.choice</code> — тізімнің кездейсоқ элементі</span></label>
+    </div>
+    <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 6 · 18 декабря</b>.">Келесі сабақ: <b>6-сабақ · 18 желтоқсан</b>.</p>
+  </div>
+  <div class="card">
+    <h3 data-ru="🏠 Домашка: «Камень-ножницы-бумага» до 3 побед">🏠 Үй тапсырмасы: «Тас-қайшы-қағаз» 3 жеңіске дейін</h3>
+    <p data-ru="Компьютер выбирает через <code>random.choice</code>. Игра идёт, пока кто-то не наберёт 3 победы. Допиши проверку победителя (используй <code>and</code> / <code>or</code>).">Компьютер <code>random.choice</code> арқылы таңдайды. Біреуі 3 жеңіс жинағанша ойын жүреді. Жеңімпазды тексеруді өзің жаз (<code>and</code> / <code>or</code> қолдан).</p>
+    <div class="ed" data-file="rps.py" data-h="320"></div>
+    <p class="note" style="margin-top:10px" data-ru="⭐ Бонус: если игрок ввёл слово не из списка — проверь через <code>not in</code> и попроси ввести снова.">⭐ Бонус: ойыншы тізімде жоқ сөз енгізсе — <code>not in</code> арқылы тексеріп, қайта енгізуді сұра.</p>
   </div>
 </div>
 </section>
@@ -1141,12 +1342,11 @@ while n &gt; 0:
     <div class="who" id="who">?</div>
     <div style="display:flex;gap:8px;margin-bottom:12px"><button class="pri" id="pickGo" style="flex:1" data-ru="Выбрать 🎲">Таңдау 🎲</button><button id="pickX" data-ru="Закрыть">Жабу</button></div>
     <label class="note" for="names" data-ru="Список учеников (по одному имени в строке, сохраняется в браузере)">Оқушылар тізімі (әр жолға бір есім, браузерде сақталады)</label>
-    <textarea id="names">Айым
-Нұрасыл
-Дана
-Әли
-Томирис
-Ерасыл</textarea>
+    <textarea id="names">Ибрахим
+Жансерік
+Нұрбақыт
+Асылжан
+Ерен</textarea>
   </div>
 </div>
 
@@ -1222,10 +1422,10 @@ R(()=>{
 });
 
 /* ---------- lessons & timeline ---------- */
-const READY={1:'l1',2:'l2',3:'l3',4:'l4'};
+const READY={1:'l1',2:'l2',3:'l3',4:'l4',5:'l5'};
 const BL=[[{kk:'Кодты қолмен',ru:'Код руками'},'1–6 · Python','var(--c1)'],[{kk:'Python-жоба және веб',ru:'Python-проект и веб'},'7–12 · HTML, CSS, JS','#3B74CB'],[{kk:'AI және Telegram-бот',ru:'AI и Telegram-бот'},'13–18 · LLM, API','var(--c2)'],[{kk:'Vibe coding және бітіру',ru:'Vibe coding и выпускной'},'19–24 · MVP, Demo Day','var(--c3)']];
 const T=[
-['Сәлем, код: print, input, айнымалы','Привет, код: print, input, переменные'],['Ақша санаймыз: типтер мен арифметика','Считаем деньги: типы и арифметика'],['Айырықтар: if / elif / else','Развилки: if / elif / else'],['Санды тап: while және кездейсоқтық','Угадай число: while и случайность'],['Циклдер мен тізімдер','Циклы и списки'],['Функциялар','Функции'],
+['Сәлем, код: print, input, айнымалы','Привет, код: print, input, переменные'],['Ақша санаймыз: типтер мен арифметика','Считаем деньги: типы и арифметика'],['Айырықтар: if / elif / else','Развилки: if / elif / else'],['Санды тап: while және кездейсоқтық','Угадай число: while и случайность'],['Тізімдер мен қайталау: for','Списки и повторы: for'],['Функциялар','Функции'],
 ['Сөздіктер','Словари'],['Квиз-бот','Квиз-бот'],['HTML + Copilot','HTML + Copilot'],['CSS: стиль','CSS: стили'],['JavaScript','JavaScript'],['Портфолио-сайт, GitHub Pages','Сайт-портфолио, GitHub Pages'],
 ['LLM қалай жұмыс істейді, Teachable Machine','Как работает LLM, Teachable Machine'],['Промптинг','Промптинг'],['Telegram-бот негіздері','Основы Telegram-бота'],['AI бар Telegram-бот','Telegram-бот с AI'],['API және fetch','API и fetch'],['Қателерді жөндеу','Отладка'],
 ['Техникалық тапсырма, vibe coding','ТЗ и vibe coding'],['Веб-қосымша','Веб-приложение'],['Итерациялар','Итерации'],['Тестілеу','Тестирование'],['MVP және қорғауға дайындық','MVP и подготовка к защите'],['Бітіру және Demo Day','Выпускной и Demo Day']
@@ -1241,7 +1441,7 @@ R(()=>{
   $('#tl').innerHTML=BL.map((b,r)=>`<div class="row" style="--bc:${b[2]}"><h3>${L(b[0])}<small>${b[1]}</small></h3><div class="nodes">`+
     T.slice(r*6,r*6+6).map((t,j)=>{const n=r*6+j+1;return `<button class="nd${PROJ.includes(n)?' p':''}${READY[n]?' av':''}" data-n="${n}"><b>${n}</b>${esc(L(t))}</button>`}).join('')+'</div></div>').join('');
   tlShow(tlSel);
-  $('#lessonCards').innerHTML=[1,2,3,4,5].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
+  $('#lessonCards').innerHTML=[1,2,3,4,5,6].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
     return READY[n]?`<a class="lc" href="#${READY[n]}-1"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d}</small></a>`
     :`<div class="lc soon"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d} · ${L(UI.soon)}</small></div>`}).join('');
 });
@@ -1296,8 +1496,8 @@ $('#tGo').onclick=()=>{if(tick){clearInterval(tick);tick=null;$('#tGo').textCont
 $('#tPlus').onclick=()=>{left+=60;tShow()};$('#tMinus').onclick=()=>{left=Math.max(0,left-60);tShow()};
 
 /* ---------- picker ---------- */
-const nm=store.get('cf_names');if(nm)$('#names').value=nm;
-$('#names').oninput=()=>store.set('cf_names',$('#names').value);
+const nm=store.get('cf_names_v2');if(nm)$('#names').value=nm;
+$('#names').oninput=()=>store.set('cf_names_v2',$('#names').value);
 $('#pickBtn').onclick=()=>$('#mod').classList.add('on');
 $('#pickX').onclick=()=>$('#mod').classList.remove('on');
 $('#mod').onclick=e=>{if(e.target.id==='mod')$('#mod').classList.remove('on')};
@@ -1625,6 +1825,108 @@ print(f"Я загадал число от 1 до {top}. Попыток: {tries}!
 # Дальше: игровой цикл с урока, только вместо 7 — tries`}
 });
 
+Object.assign(CODE,{
+'students.py':{kk:`students = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+
+print(students[0])
+print(students[2])
+print(students[-1])
+print(len(students))`,ru:`students = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+
+print(students[0])
+print(students[2])
+print(students[-1])
+print(len(students))`},
+'list_ops.py':{kk:`games = ["Minecraft", "Roblox"]
+games.append("FIFA")
+
+print(games)
+print(len(games))
+print("Roblox" in games)
+print("Tetris" in games)`,ru:`games = ["Minecraft", "Roblox"]
+games.append("FIFA")
+
+print(games)
+print(len(games))
+print("Roblox" in games)
+print("Tetris" in games)`},
+'for_loop.py':{kk:`students = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+
+for name in students:
+    print(f"Сәлем, {name}! 👋")
+
+for i in range(1, 6):
+    print(f"{i}-қадам")`,ru:`students = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+
+for name in students:
+    print(f"Привет, {name}! 👋")
+
+for i in range(1, 6):
+    print(f"Шаг {i}")`},
+'choice.py':{kk:`import random
+
+students = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+print("Тақтаға шығады:", random.choice(students))`,ru:`import random
+
+students = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+print("К доске идёт:", random.choice(students))`},
+'phrases.py':{kk:`import random
+
+who = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+how = ["көзін жұмып", "сыбырлап", "бір аяқпен тұрып", "күліп"]
+what = ["10 рет отырып-тұрады", "мысықша мияулайды", "робот сияқты жүреді", "3 әзіл айтады"]
+
+print("🎰 Бүгінгі тапсырма:")
+print(f"{random.choice(who)} {random.choice(how)} {random.choice(what)}!")`,ru:`import random
+
+who = ["Ибрахим", "Жансерік", "Нұрбақыт", "Асылжан", "Ерен"]
+how = ["с закрытыми глазами", "шёпотом", "стоя на одной ноге", "смеясь"]
+what = ["делает 10 приседаний", "мяукает как кошка", "ходит как робот", "рассказывает 3 шутки"]
+
+print("🎰 Задание на сегодня:")
+print(f"{random.choice(who)} {random.choice(how)} {random.choice(what)}!")`},
+'top5.py':{kk:`games = ["Minecraft", "Roblox", "FIFA", "Brawl Stars", "Among Us"]
+
+print("🏆 Менің ТОП-5 ойыным")
+for i in range(len(games)):
+    print(f"{i + 1}. {games[i]}")`,ru:`games = ["Minecraft", "Roblox", "FIFA", "Brawl Stars", "Among Us"]
+
+print("🏆 Мой ТОП-5 игр")
+for i in range(len(games)):
+    print(f"{i + 1}. {games[i]}")`},
+'rps.py':{kk:`import random
+
+options = ["тас", "қайшы", "қағаз"]
+me = 0
+pc = 0
+
+while me < 3 and pc < 3:
+    player = input("тас / қайшы / қағаз: ")
+    comp = random.choice(options)
+    print(f"Компьютер: {comp}")
+    if player == comp:
+        print("Тең 🤝")
+    # ТАПСЫРМА: кім жеңгенін тексер, me немесе pc-ға 1 қос
+    print(f"Есеп: {me} : {pc}")
+
+print("Ойын бітті!")`,ru:`import random
+
+options = ["камень", "ножницы", "бумага"]
+me = 0
+pc = 0
+
+while me < 3 and pc < 3:
+    player = input("камень / ножницы / бумага: ")
+    comp = random.choice(options)
+    print(f"Компьютер: {comp}")
+    if player == comp:
+        print("Ничья 🤝")
+    # ЗАДАНИЕ: проверь, кто победил, и прибавь 1 к me или pc
+    print(f"Счёт: {me} : {pc}")
+
+print("Игра окончена!")`}
+});
+
 /* ---------- Python (Pyodide) ---------- */
 const PV='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
 let pyP=null,curCon=null;
@@ -1719,6 +2021,7 @@ const FLIPS={
 };
 FLIPS.l3warm=[['print(7 // 2)','3',{kk:'бүтін бөлігі',ru:'целая часть'}],['print(7 % 2)','1',{kk:'қалдық',ru:'остаток'}],['print(type(8 / 4))',"<class 'float'>",{kk:'/ әрқашан float',ru:'/ всегда float'}],['print(f"{3 * 4} ₸")','12 ₸',{kk:'жақшаның ішінде есептелді',ru:'посчиталось в скобках'}]];
 FLIPS.l4warm=[['print(3 != 3)','False',{kk:'3 тең 3-ке',ru:'3 равно 3'}],['print(5 > 3 and 2 > 4)','False',{kk:'and: екеуі де керек',ru:'and: нужны оба'}],['x = 15\nif x > 10:\n    print("A")\nelif x > 5:\n    print("B")','A',{kk:'бірінші True тармағы',ru:'первая ветка с True'}],['print(not False)','True',{kk:'not төңкереді',ru:'not переворачивает'}]];
+FLIPS.l5warm=[['n = 3\nwhile n > 0:\n    n = n - 1\nprint(n)','0',{kk:'n 0 болғанда цикл тоқтады',ru:'при n = 0 цикл остановился'}],['x = 0\nwhile x < 10:\n    x = x + 5\nprint(x)','10',{kk:'0 → 5 → 10',ru:'0 → 5 → 10'}],['while True:\n    break\nprint("ok")','ok',{kk:'break бірден шығарды',ru:'break сразу вывел'}],['import random\nprint(random.randint(7, 7))','7',{kk:'ауқымда бір ғана сан',ru:'в диапазоне одно число'}]];
 $$('[data-flip]').forEach(el=>{const F=FLIPS[el.dataset.flip];
   R(()=>{el.innerHTML=F.map((f,i)=>`<button data-i="${i}" style="white-space:pre-wrap">${esc(f[0])}<small>${lang==='ru'?'нажми →':'бас →'}</small></button>`).join('')});
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=F[+b.dataset.i];
@@ -1763,9 +2066,11 @@ SORTS.l3bool={title:{kk:'🎮 True ма, False ма?',ru:'🎮 True или False
  items:[['5 > 3','t',{kk:'5 үлкен 3-тен',ru:'5 больше 3'}],['7 < 2','f',{kk:'7 кіші емес',ru:'7 не меньше 2'}],['10 >= 10','t',{kk:'тең болса да True',ru:'равно — тоже True'}],['3 != 3','f',{kk:'3 тең 3-ке, демек False',ru:'3 равно 3, значит False'}],['"5" == 5','f',{kk:'жол мен сан тең емес',ru:'строка и число не равны'}],['2 + 2 == 4','t',{kk:'алдымен есептейді: 4 == 4',ru:'сначала считает: 4 == 4'}],['"Ай" == "ай"','f',{kk:'бас әріп маңызды',ru:'регистр важен'}],['not True','f',{kk:'not төңкереді',ru:'not переворачивает'}],['5 > 3 and 2 > 4','f',{kk:'and: екеуі де керек',ru:'and: нужны оба'}],['5 > 3 or 2 > 4','t',{kk:'or: біреуі жеткілікті',ru:'or: хватит одного'}]]};
 SORTS.l4stop={small:1,title:{kk:'🎮 Тоқтай ма, шексіз бе?',ru:'🎮 Остановится или бесконечный?'},cats:[['s',{kk:'Тоқтайды ✋',ru:'Остановится ✋'},'pri'],['i',{kk:'Шексіз 🌀',ru:'Бесконечный 🌀'},'mag']],
  items:[['while True:\n    print("hi")','i',{kk:'True ешқашан False болмайды',ru:'True никогда не станет False'}],['n = 0\nwhile n < 3:\n    n = n + 1','s',{kk:'n 3-ке жетеді',ru:'n дойдёт до 3'}],['n = 5\nwhile n > 0:\n    print(n)','i',{kk:'n өзгермейді',ru:'n не меняется'}],['while True:\n    break','s',{kk:'break бірден шығарады',ru:'break сразу выводит'}],['n = 10\nwhile n > 0:\n    n = n + 1','i',{kk:'n өседі, ешқашан 0 болмайды',ru:'n растёт и никогда не станет 0'}],['n = 10\nwhile n > 0:\n    n = n - 2','s',{kk:'10, 8, 6, 4, 2, 0 — тоқтады',ru:'10, 8, 6, 4, 2, 0 — стоп'}]]};
+SORTS.l5fw={small:1,title:{kk:'🎮 for ма, while ма?',ru:'🎮 for или while?'},cats:[['f','for','pri'],['w','while','mag']],
+ items:[[{kk:'Әр оқушыға сәлем айту',ru:'Поздороваться с каждым учеником'},'f',{kk:'тізім белгілі — for',ru:'список известен — for'}],[{kk:'Пароль дұрыс болғанша сұрау',ru:'Спрашивать пароль, пока не верный'},'w',{kk:'қанша рет екені белгісіз — while',ru:'неизвестно сколько раз — while'}],[{kk:'1-ден 10-ға дейін санау',ru:'Посчитать от 1 до 10'},'f',{kk:'range(1, 11)',ru:'range(1, 11)'}],[{kk:'Біреуі 3 рет жеңгенше ойнау',ru:'Играть, пока кто-то не победит 3 раза'},'w',{kk:'оқиғаны күтеміз — while',ru:'ждём события — while'}],[{kk:'Тізімдегі әр ойынды шығару',ru:'Вывести каждую игру из списка'},'f',{kk:'for game in games',ru:'for game in games'}],[{kk:'Пайдаланушы «стоп» жазғанша сұрау',ru:'Спрашивать, пока пользователь не напишет «стоп»'},'w',{kk:'шарт: answer != "стоп"',ru:'условие: answer != "стоп"'}]]};
 $$('[data-sort]').forEach(el=>{const G=SORTS[el.dataset.sort];let i=0,sc=0,lock=false;
   const draw=()=>{const done=i>=G.items.length;
-    el.innerHTML=`<h3>${L(G.title)}</h3><div class="big" style="${G.small?'font-size:clamp(17px,1.7vw,22px);text-align:left;white-space:pre-wrap;line-height:1.5':'font-size:clamp(32px,4.6vw,58px)'}">${done?`${sc} / ${G.items.length}`:esc(G.items[i][0])}</div>
+    el.innerHTML=`<h3>${L(G.title)}</h3><div class="big" style="${G.small?'font-size:clamp(17px,1.7vw,22px);text-align:left;white-space:pre-wrap;line-height:1.5':'font-size:clamp(32px,4.6vw,58px)'}">${done?`${sc} / ${G.items.length}`:esc(L(G.items[i][0]))}</div>
     <div class="cats">${G.cats.map(c=>`<button class="${c[2]}" data-a="${c[0]}">${esc(L(c[1]))}</button>`).join('')}</div>
     <div class="fb ${done?'y':''}">${done?(sc===G.items.length?L(UI.r1):(lang==='ru'?'Хорошо! Нажми любую кнопку, чтобы сыграть ещё.':'Жақсы! Қайта ойнау үшін кез келген батырманы бас.')):''}</div><div class="score">${done?'':`${L(UI.score)}: ${sc} · ${i+1}/${G.items.length}`}</div>`};
   el.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||lock)return;
@@ -1816,6 +2121,13 @@ QUIZ.l4quiz={q:[
   Q({kk:'Не шығады?',ru:'Что выведет?'},['2','3','4'],1,{kk:'n: 1, 2, 3 — сосын 3 < 3 False.',ru:'n: 1, 2, 3 — потом 3 < 3 False.'},'n = 0\nwhile n < 3:\n    n = n + 1\nprint(n)'),
   Q({kk:'Бұл цикл неге шексіз?',ru:'Почему этот цикл бесконечный?'},[{kk:'n ешқашан өзгермейді',ru:'n никогда не меняется'},{kk:'print қате',ru:'Ошибка в print'},{kk:'5 тым үлкен',ru:'5 слишком большое'}],0,{kk:'Ішінде <code>n = n - 1</code> керек.',ru:'Внутри нужно <code>n = n - 1</code>.'},'n = 5\nwhile n > 0:\n    print(n)'),
   Q({kk:'Ақылды стратегиямен 1–100 санын ең көбі неше әрекетте табуға болады?',ru:'За сколько попыток максимум можно угадать число 1–100 умной стратегией?'},['7','10','50'],0,{kk:'Әр жолы жартысы кетеді: 100→50→25→13→7→4→2→1.',ru:'Каждый раз уходит половина: 100→50→25→13→7→4→2→1.'})]};
+QUIZ.l5quiz={q:[
+  Q({kk:'Не шығады?',ru:'Что выведет?'},['A','B','C'],0,{kk:'Индекс 0-ден басталады.',ru:'Индекс начинается с 0.'},'games = ["A", "B", "C"]\nprint(games[0])'),
+  Q({kk:'Не шығады?',ru:'Что выведет?'},['C','B','IndexError'],0,{kk:'[-1] — соңғы элемент.',ru:'[-1] — последний элемент.'},'games = ["A", "B", "C"]\nprint(games[-1])'),
+  Q({kk:'Не шығады?',ru:'Что выведет?'},['1 2 3','0 1 2','0 1 2 3'],1,{kk:'range(3) = 0, 1, 2 — stop кірмейді.',ru:'range(3) = 0, 1, 2 — stop не входит.'},'for i in range(3):\n    print(i)'),
+  Q({kk:'<code>games.append("D")</code> не істейді?',ru:'Что делает <code>games.append("D")</code>?'},[{kk:'Тізімнің басына қосады',ru:'Добавляет в начало'},{kk:'Тізімнің соңына қосады',ru:'Добавляет в конец'},{kk:'"D"-ны өшіреді',ru:'Удаляет "D"'}],1,{kk:'append — соңына қосу.',ru:'append — добавить в конец.'}),
+  Q({kk:'Не шығады?',ru:'Что выведет?'},['4','3','2'],0,{kk:'len — элементтер саны.',ru:'len — количество элементов.'},'x = [5, 7, 9]\nx.append(1)\nprint(len(x))'),
+  Q({kk:'Неше рет қайталанатыны алдын ала белгілі болса, қай цикл ыңғайлы?',ru:'Какой цикл удобнее, если заранее известно, сколько повторов?'},['for','while'],0,{kk:'Белгілі тізім не сан — for.',ru:'Известный список или число — for.'})]};
 $$('[data-quiz]').forEach(el=>{const G=QUIZ[el.dataset.quiz];let i=0,sc=0;
   const head=()=>G.title?`<h3>${L(G.title)}</h3>`:'';
   const draw=()=>{const N=G.q.length;
@@ -2015,6 +2327,79 @@ function gTry(){const ru=lang==='ru',v=$('#gIn').value.trim(),n=+v;
   if(!over&&att>=MAXA){over=true;gcls='n';gmsg=`😢 ${ru?'Попытки кончились. Число':'Әрекет бітті. Сан'}: ${sec}`}
   gDraw()}
 R(()=>{if(!sec)gNew();else{if(!over)gmsg='';gDraw()}});
+}
+
+/* ---------- lesson 5 components ---------- */
+{
+const ST=['Ибрахим','Жансерік','Нұрбақыт','Асылжан','Ерен'];
+const q=s=>`"${s}"`;
+/* train / index */
+let ix=0;
+function ixDraw(){const n=ST.length,ru=lang==='ru';
+  const real=ix<0?n+ix:ix,ok=real>=0&&real<n;
+  $('#train').innerHTML=ST.map((s,i)=>`<div style="flex:1;min-width:120px;text-align:center"><div style="border:2px solid ${ok&&i===real?'var(--c3)':'var(--c2)'};background:${ok&&i===real?'color-mix(in srgb,var(--c3) 14%,var(--card))':'var(--card)'};border-radius:12px;padding:14px 6px;font-weight:600;font-size:clamp(15px,1.5vw,19px)">🚃 ${esc(s)}</div><div class="mono" style="margin-top:4px;font-weight:600;color:var(--c2t)">${i}</div><div class="mono note">${i-n}</div></div>`).join('');
+  $('#ixLen').textContent=`len(students) = ${n}`;
+  $('#ixOut').innerHTML=ok?`<div>students[${ix}] → ${esc(q(ST[real]))}</div>`:`<div class="er">IndexError: list index out of range</div><div class="hint">💡 ${ru?`Индексы только от 0 до ${n-1} (или от -${n} до -1)`:`Индекстер тек 0-ден ${n-1}-ге дейін (немесе -${n}-ден -1-ге дейін)`}</div>`;}
+$('#ixIn').addEventListener('input',()=>{ix=Math.trunc(+$('#ixIn').value||0);ixDraw()});
+$$('[data-ix]').forEach(b=>b.onclick=()=>{ix=+b.dataset.ix;$('#ixIn').value=ix;ixDraw()});
+R(ixDraw);
+
+/* list ops */
+let games=['Minecraft','Roblox'],log=[];
+function loDraw(){$('#loList').innerHTML=games.map((g,i)=>`<span class="chip"><b class="mono" style="color:var(--c2t)">${i}</b> ${esc(g)}</span>`).join('');
+  $('#loCode').textContent=`games = [${games.map(q).join(', ')}]\nlen(games) → ${games.length}`+(log.length?'\n\n'+log.slice(-4).join('\n'):'')}
+function loVal(){const v=$('#loIn').value.trim();if(!v){$('#loErr').textContent=lang==='ru'?'Сначала напиши название игры':'Алдымен ойын атауын жаз';return null}return v}
+$('#loAdd').onclick=()=>{const v=loVal();if(v===null)return;games.push(v);log.push(`games.append(${q(v)})`);$('#loIn').value='';loDraw()};
+$('#loIn2').onclick=()=>{const v=loVal();if(v===null)return;log.push(`${q(v)} in games → ${games.includes(v)?'True':'False'}`);loDraw()};
+$('#loIn').oninput=()=>$('#loErr').textContent='';
+$('#loIn').onkeydown=e=>{if(e.key==='Enter')$('#loAdd').click()};
+$('#loRe').onclick=()=>{games=['Minecraft','Roblox'];log=[];loDraw()};
+R(loDraw);
+
+/* for over students animation */
+let ft=null;
+function fReset(){clearInterval(ft);ft=null;
+  $('#fcode5').innerHTML=`students = [${ST.map(q).join(', ')}]\n\nfor name in students:\n    print(f"${lang==='ru'?'Привет':'Сәлем'}, {name}! 👋")`;
+  $('#fout5').innerHTML=`<span class="ph">${lang==='ru'?'Нажми ▶ Показать':'▶ Көрсету бас'}</span>`}
+$('#fgo').onclick=()=>{fReset();$('#fout5').innerHTML='';let i=0;
+  const step=()=>{if(i>=ST.length){clearInterval(ft);ft=null;$('#fout5').insertAdjacentHTML('beforeend',`<div class="hint">✓ ${lang==='ru'?'Список кончился — цикл остановился сам':'Тізім бітті — цикл өзі тоқтады'}</div>`);return}
+    $('#fout5').insertAdjacentHTML('beforeend',`<div><span style="color:#8E9AD0">name = ${esc(q(ST[i]))} →</span> ${lang==='ru'?'Привет':'Сәлем'}, ${esc(ST[i])}! 👋</div>`);i++};
+  step();ft=setInterval(step,700)};
+R(fReset);
+
+/* range builder */
+function rDraw(){const a=+$('#rA').value,b=+$('#rB').value,c=+$('#rC').value;
+  $('#rAo').textContent=a;$('#rBo').textContent=b;$('#rCo').textContent=c;
+  const xs=[];for(let i=a;i<b;i+=c)xs.push(i);
+  $('#rCode').textContent=`for i in range(${a}, ${b}, ${c}):\n    print(i)\n\n# ${xs.length} ${lang==='ru'?'повтор(ов)':'қайталау'}`;
+  $('#rBoxes').innerHTML=xs.length?xs.map(x=>`<span class="chip mono" style="background:var(--grad);color:#fff;border-color:transparent;font-size:16px">${x}</span>`).join('')+`<span class="chip mono" style="text-decoration:line-through;opacity:.6">${b}</span>`
+    :`<span class="note">${lang==='ru'?'Пусто: start не меньше stop — цикл не выполнится ни разу':'Бос: start stop-тан кіші емес — цикл бір рет те орындалмайды'}</span>`}
+['#rA','#rB','#rC'].forEach(s=>$(s).addEventListener('input',rDraw));R(rDraw);
+
+/* random.choice: who goes to the board */
+const chHist=[];
+function chNames(){const l=$('#names').value.split('\n').map(s=>s.trim()).filter(Boolean);return l.length?l:ST}
+$('#chGo').onclick=()=>{const l=chNames();let k=0;const r=()=>l[Math.floor(Math.random()*l.length)];
+  const iv=setInterval(()=>{$('#chWho').textContent=r();if(++k>14){clearInterval(iv);const w=r();$('#chWho').textContent=w+' 🎉';chHist.unshift(w);$('#chHist').innerHTML=chHist.slice(0,8).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}},70)};
+
+/* slot machine */
+const SL={kk:{who:ST,how:['көзін жұмып','сыбырлап','бір аяқпен тұрып','күліп','өте баяу'],what:['10 рет отырып-тұрады','мысықша мияулайды','әліпбиді кері айтады','робот сияқты жүреді','3 әзіл айтады']},
+          ru:{who:ST,how:['с закрытыми глазами','шёпотом','стоя на одной ноге','смеясь','очень медленно'],what:['делает 10 приседаний','мяукает как кошка','говорит алфавит наоборот','ходит как робот','рассказывает 3 шутки']}};
+let cur3=[0,0,0],spin=null;
+function slDraw(){const S=SL[lang],keys=['who','how','what'];
+  $('#slot').innerHTML=keys.map((k,i)=>`<div style="text-align:center"><div class="mono note">random.choice(${k})</div><div style="border:2px solid var(--c2);border-radius:12px;padding:16px 6px;font-weight:600;min-height:70px;display:flex;align-items:center;justify-content:center;background:var(--card)">${esc(S[k][cur3[i]])}</div></div>`).join('')}
+function slFinal(){const S=SL[lang];$('#slotOut').textContent=`${S.who[cur3[0]]} ${S.how[cur3[1]]} ${S.what[cur3[2]]}!`}
+$('#slotGo').onclick=()=>{clearInterval(spin);let k=0;$('#slotOut').textContent='🎰 …';
+  spin=setInterval(()=>{k++;cur3=cur3.map((v,i)=>k<8+i*4?Math.floor(Math.random()*5):v);slDraw();if(k>=16){clearInterval(spin);spin=null;slFinal()}},80)};
+R(()=>{slDraw();$('#slotOut').textContent=lang==='ru'?'Нажми «Крутить» 🎰':'«Айналдыр» бас 🎰'});
+
+/* top-5 rating */
+let top=['Minecraft','Roblox','FIFA','Brawl Stars','Among Us'];
+function tDraw(){
+  $('#top5').innerHTML=top.map((g,i)=>`<div style="display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card)"><b class="mono" style="font-size:20px;color:var(--c2t)">${i+1}</b><span style="font-weight:600">${esc(g)}</span><button class="chip" data-mv="${i}|-1" aria-label="up">↑</button><button class="chip" data-mv="${i}|1" aria-label="down">↓</button></div>`).join('');
+  $('#top5code').textContent=`games = [${top.map(q).join(', ')}]\n\nfor i in range(len(games)):\n    print(f"{i + 1}. {games[i]}")`;}
+$('#top5').addEventListener('click',e=>{const b=e.target.closest('[data-mv]');if(!b)return;const[i,d]=b.dataset.mv.split('|').map(Number);const j=i+d;if(j<0||j>=top.length)return;[top[i],top[j]]=[top[j],top[i]];tDraw()});
+R(tDraw);
 }
 
 /* ---------- language switch & start ---------- */
