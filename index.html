@@ -318,7 +318,7 @@ button.chip{min-height:36px}
   <p class="lead" data-ru="★ — проектный урок, ▶ — урок уже готов. Нажми на любой урок.">★ — жоба сабағы, ▶ — сабақ дайын. Кез келген сабақты бас.</p>
   <div class="tl" id="tl"></div>
   <div class="tld card" id="tlDet" aria-live="polite"></div>
-  <p class="note" style="margin-top:10px" data-ru="Темы уроков 8–24 взяты из плана курса и уточняются по ходу подготовки.">8–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
+  <p class="note" style="margin-top:10px" data-ru="Темы уроков 9–24 взяты из плана курса и уточняются по ходу подготовки.">9–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
 </div>
 </section>
 
@@ -1684,12 +1684,189 @@ while i &lt; 3:
       <label><input type="checkbox"><span data-ru="Чистим ответ: <code>.strip().lower()</code>">Жауапты тазалаймыз: <code>.strip().lower()</code></span></label>
     </div>
     <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 8 · 23 декабря</b> — превращаем каркас в квиз-бот ★">Келесі сабақ: <b>8-сабақ · 23 желтоқсан</b> — қаңқаны квиз-ботқа айналдырамыз ★</p>
+    <button class="pri" data-goto="l8-1" data-ru="Открыть урок 8 →">8-сабақты ашу →</button>
   </div>
   <div class="card">
     <h3 data-ru="🏠 Домашка: 15 вопросов и оценка">🏠 Үй тапсырмасы: 15 сұрақ және баға</h3>
     <p data-ru="Расширь квиз до <b>15 вопросов</b>. В конце выведи оценку по <b>трём порогам</b>: 80% и выше, 50–79%, ниже 50%.">Квизді <b>15 сұраққа</b> дейін кеңейт. Соңында <b>үш шек</b> бойынша баға шығар: 80% және жоғары, 50–79%, 50%-дан төмен.</p>
     <div class="ed" data-file="quiz15.py" data-h="420"></div>
     <p class="note" style="margin-top:10px" data-ru="⭐ Бонус: собери ошибки в список <code>wrong</code> и в конце выведи, какие вопросы стоит повторить.">⭐ Бонус: қателерді <code>wrong</code> тізіміне жинап, соңында қай сұрақтарды қайталау керектігін шығар.</p>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ================= LESSON 8 ================= -->
+<div class="deck" data-deck="l8" data-name="8-сабақ" data-name-ru="Урок 8">
+
+<section class="slide" data-title="8-сабақ · Консольдегі квиз-бот" data-title-ru="Урок 8 · Квиз-бот в консоли">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em data-ru="Урок 8">8-сабақ</em><span data-ru="23 декабря · 60 минут · Чекпойнт № 1">23 желтоқсан · 60 минут · № 1 чекпойнт</span></div>
+    <h1 data-ru="Квиз-бот в консоли 🤖">Консольдегі квиз-бот 🤖</h1>
+    <p class="lead" data-ru="Собираем всё, что знаем, в одну программу. 40 минут строим <b>квиз-бот</b> (результат № 2 курса), потом 20 минут — <b>чекпойнт</b>: 3 задания самостоятельно.">Білгеннің бәрін бір бағдарламаға жинаймыз. 40 минут <b>квиз-бот</b> құрастырамыз (курстың № 2 нәтижесі), сосын 20 минут — <b>чекпойнт</b>: 3 тапсырманы өз бетіңше орындайсың.</p>
+    <div class="card" style="margin-top:16px">
+      <h3 data-ru="Сегодня собираем">Бүгін жинаймыз</h3>
+      <div class="chips"><span class="chip" data-ru="данные → функции → главный цикл">деректер → функциялар → басты цикл</span><span class="chip" data-ru="меню">мәзір</span><span class="chip" data-ru="лимит попыток">әрекет шегі</span><span class="chip" data-ru="титул">атақ</span><span class="chip" data-ru="ветка «поболтать»">«сөйлесу» тармағы</span><span class="chip" data-ru="★ рекорд в файл">★ рекорд файлға</span></div>
+      <p class="note" style="margin:12px 0 0" data-ru="🚫 Сегодня AI и интернет выключены. Только VS Code и твоя голова 🧠">🚫 Бүгін AI мен интернет өшірулі. Тек VS Code және өз басың 🧠</p>
+    </div>
+    <p class="proj" style="--bc:#3B74CB;margin-top:14px" data-ru="★ Проект № 2 курса">★ Курстың № 2 жобасы</p>
+  </div>
+  <ol class="plan" data-plan="l8"></ol>
+</div>
+</section>
+
+<section class="slide" data-title="Ережелер және жаттығу" data-title-ru="Правила и разминка" data-min="4" data-time="00–04" data-plan-kk="Бүгінгі ережелер және жаттығу" data-plan-ru="Правила дня и разминка">
+<div class="wrap">
+  <div class="kick"><em>00–04</em><span data-ru="правила">ережелер</span></div>
+  <h2 data-ru="Сегодня работаем без подсказок 💪">Бүгін көмексіз жұмыс істейміз 💪</h2>
+  <div class="g4" style="margin-bottom:18px">
+    <div class="card" style="border-top:5px solid var(--bad)"><div style="font-size:40px">🚫🤖</div><h3 data-ru="AI выключен">AI өшірулі</h3><p class="note" style="margin:0" data-ru="Ни ChatGPT, ни Copilot">ChatGPT те, Copilot та жоқ</p></div>
+    <div class="card" style="border-top:5px solid var(--bad)"><div style="font-size:40px">🚫🌐</div><h3 data-ru="Интернет выключен">Интернет өшірулі</h3><p class="note" style="margin:0" data-ru="Никаких поисков">Ешқандай іздеу жоқ</p></div>
+    <div class="card" style="border-top:5px solid var(--ok)"><div style="font-size:40px">✅💻</div><h3>VS Code</h3><p class="note" style="margin:0" data-ru="Пишем и запускаем там">Сонда жазып, іске қосамыз</p></div>
+    <div class="card" style="border-top:5px solid var(--ok)"><div style="font-size:40px">✅📂</div><h3 data-ru="Свои файлы">Өз файлдарың</h3><p class="note" style="margin:0" data-ru="Можно смотреть код уроков 1–7">1–7-сабақтардың кодын қарауға болады</p></div>
+  </div>
+  <div class="flip" data-flip="l8warm"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Құрылым: деректер → функциялар → цикл" data-title-ru="Структура: данные → функции → цикл" data-min="5" data-time="04–09" data-plan-kk="Құрылым: деректер → функциялар → басты цикл" data-plan-ru="Структура: данные → функции → главный цикл">
+<div class="wrap">
+  <div class="kick"><em>04–09</em><span data-ru="структура">құрылым</span></div>
+  <h2 data-ru="Любая программа — три этажа 🏢">Кез келген бағдарлама — үш қабат 🏢</h2>
+  <div class="g2">
+    <div>
+      <div id="arch" style="display:grid;gap:10px"></div>
+      <p class="note" style="margin-top:10px" data-ru="Нажми на этаж — справа подсветится его часть кода.">Қабатты бас — оң жақта оның код бөлігі жарықтанады.</p>
+    </div>
+    <div class="ed"><pre id="archCode" style="margin:0;padding:14px 16px;font:clamp(12px,1.05vw,14px)/1.5 'JetBrains Mono',monospace;max-height:560px;overflow:auto"></pre></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Кілт сөзді чат-бот" data-title-ru="Чат-бот на ключевых словах" data-min="5" data-time="09–14" data-plan-kk="Кілт сөздерге негізделген чат-бот" data-plan-ru="Чат-бот на ключевых словах">
+<div class="wrap">
+  <div class="kick"><em>09–14</em><span data-ru="чат-бот">чат-бот</span></div>
+  <h2 data-ru="Бот ищет ключевые слова 🔎💬">Бот кілт сөздерді іздейді 🔎💬</h2>
+  <div class="g2">
+    <div class="game">
+      <div class="con" id="cbLog" style="border-radius:10px;min-height:220px;max-height:320px"></div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><input id="cbIn" style="flex:1;min-width:160px" aria-label="message"><button class="pri" id="cbGo" data-ru="Отправить">Жіберу</button></div>
+      <div class="err" id="cbErr"></div>
+      <div class="chips" id="cbHints" style="margin-top:6px"></div>
+    </div>
+    <div>
+      <pre class="snip" id="cbCode"></pre>
+      <div class="card">
+        <p style="margin:0" data-ru="Бот не понимает смысл — он просто проверяет: есть ли в сообщении слово-ключ из словаря <code>CHAT</code>? Это <code>in</code> со строками: <code>&quot;сәлем&quot; in &quot;сәлем бот!&quot;</code> → <code>True</code>. Так работали первые чат-боты, а настоящий AI мы разберём в блоке 3.">Бот мағынаны түсінбейді — ол жай тексереді: хабарламада <code>CHAT</code> сөздігіндегі кілт сөз бар ма? Бұл — жолдармен <code>in</code>: <code>"сәлем" in "сәлем бот!"</code> → <code>True</code>. Алғашқы чат-боттар осылай жұмыс істеген, ал нағыз AI-ды 3-блокта талдаймыз.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Құрастыру 1: мәзір және квиз" data-title-ru="Сборка 1: меню и квиз" data-min="13" data-time="14–27" data-plan-kk="Құрастыру 1: деректер, әрекет шегі, мәзір" data-plan-ru="Сборка 1: данные, лимит попыток, меню">
+<div class="wrap">
+  <div class="kick"><em>14–27</em><span data-ru="сборка">құрастыру</span></div>
+  <h2 data-ru="Вот что должно получиться 🎯">Мынадай нәрсе шығуы керек 🎯</h2>
+  <div class="g2">
+    <div class="ed">
+      <div class="tb"><span data-ru="Демо квиз-бота (как будет в консоли VS Code)">Квиз-бот демосы (VS Code консолінде қалай болады)</span><button id="botRe" class="run" data-ru="↺ Заново">↺ Қайта</button></div>
+      <div class="con" id="botCon" style="min-height:420px;max-height:460px"></div>
+    </div>
+    <div>
+      <h3 data-ru="Этапы 1–3">1–3 кезеңдер</h3>
+      <div class="chk">
+        <label><input type="checkbox"><span data-ru="<b>1. Данные.</b> Список <code>QUIZ</code> (6+ вопросов-словарей), словарь <code>CHAT</code>, константа <code>MAX_TRIES = 2</code>"><b>1. Деректер.</b> <code>QUIZ</code> тізімі (6+ сұрақ-сөздік), <code>CHAT</code> сөздігі, <code>MAX_TRIES = 2</code> тұрақтысы</span></label>
+        <label><input type="checkbox"><span data-ru="<b>2. Функция <code>ask(item)</code>.</b> Даёт <code>MAX_TRIES</code> попыток, возвращает 1 или 0"><b>2. <code>ask(item)</code> функциясы.</b> <code>MAX_TRIES</code> әрекет береді, 1 немесе 0 қайтарады</span></label>
+        <label><input type="checkbox"><span data-ru="<b>3. Главный цикл.</b> <code>while True</code> + меню: 1 — квиз, 2 — поболтать, 0 — выход"><b>3. Басты цикл.</b> <code>while True</code> + мәзір: 1 — квиз, 2 — сөйлесу, 0 — шығу</span></label>
+      </div>
+      <pre class="snip">def ask(item):
+    for t in range(MAX_TRIES):
+        answer = input(item["q"] + " ").strip().lower()
+        if answer == item["a"]:
+            return 1
+    return 0</pre>
+      <p class="note" data-ru="Сначала проверь каждый этап запуском — потом переходи к следующему.">Алдымен әр кезеңді іске қосып тексер — сосын келесісіне өт.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Құрастыру 2: атақ, чат, рекорд" data-title-ru="Сборка 2: титул, чат, рекорд" data-min="13" data-time="27–40" data-plan-kk="Құрастыру 2: атақ, чат, ★ рекорд файлға" data-plan-ru="Сборка 2: титул, чат, ★ рекорд в файл">
+<div class="wrap">
+  <div class="kick"><em>27–40</em><span data-ru="сборка">құрастыру</span></div>
+  <h2 data-ru="Полный код квиз-бота 🧩">Квиз-боттың толық коды 🧩</h2>
+  <div class="g2">
+    <div class="ed" data-file="quizbot.py" data-h="560"></div>
+    <div>
+      <h3 data-ru="Этапы 4–5">4–5 кезеңдер</h3>
+      <div class="chk">
+        <label><input type="checkbox"><span data-ru="<b>4. Титул.</b> Функция <code>title(score)</code>: все верно — «Квиз-мастер», половина — «Знаток», меньше — «Новичок»"><b>4. Атақ.</b> <code>title(score)</code> функциясы: бәрі дұрыс — «Квиз-шебер», жартысы — «Білгір», аз болса — «Жаңадан бастаушы»</span></label>
+        <label><input type="checkbox"><span data-ru="<b>5. Поболтать.</b> Функция <code>chat()</code>: цикл до «стоп», ответы по ключевым словам"><b>5. Сөйлесу.</b> <code>chat()</code> функциясы: «стоп»-қа дейін цикл, кілт сөздер бойынша жауап</span></label>
+        <label><input type="checkbox"><span data-ru="<b>★ Рекорд в файл.</b> Лучший результат сохраняется в <code>record.txt</code> и не пропадает после закрытия программы"><b>★ Рекорд файлға.</b> Ең жақсы нәтиже <code>record.txt</code>-ке сақталады және бағдарлама жабылғаннан кейін жоғалмайды</span></label>
+      </div>
+      <div class="ed" data-file="record.py" style="margin-top:12px"></div>
+      <p class="note" style="margin-top:8px" data-ru="<code>try / except</code> — «попробуй, а если файла ещё нет — не падай». <code>with open(...)</code> сам закрывает файл."><code>try / except</code> — «байқап көр, ал файл әлі жоқ болса — құлама». <code>with open(...)</code> файлды өзі жабады.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="№ 1 чекпойнт" data-title-ru="Чекпойнт № 1" data-min="18" data-time="40–58" data-plan-kk="№ 1 чекпойнт: 3 тапсырма" data-plan-ru="Чекпойнт № 1: 3 задания">
+<div class="wrap">
+  <div class="kick"><em>40–58</em><span data-ru="чекпойнт">чекпойнт</span></div>
+  <h2 data-ru="Чекпойнт № 1 ✍️ — сам, без AI и интернета">№ 1 чекпойнт ✍️ — өз бетіңше, AI-сыз және интернетсіз</h2>
+  <p class="lead" data-ru="Каждое задание — отдельный файл в VS Code: <code>task1.py</code>, <code>task2.py</code>, <code>task3.py</code>. Всего 10 баллов. Таймер наверху — 18 минут.">Әр тапсырма — VS Code-тағы жеке файл: <code>task1.py</code>, <code>task2.py</code>, <code>task3.py</code>. Барлығы 10 ұпай. Таймер жоғарыда — 18 минут.</p>
+  <div class="g4" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))">
+    <div class="card" style="border-top:5px solid var(--c1)">
+      <div class="chips"><span class="chip">🟢 <span data-ru="лёгкое">оңай</span></span><span class="chip">3 <span data-ru="балла">ұпай</span></span></div>
+      <h3 style="margin-top:10px" data-ru="1. Корзина покупок">1. Сатып алу себеті</h3>
+      <p data-ru="Дан словарь цен. Выведи каждый товар с ценой и в конце общую сумму.">Бағалар сөздігі берілген. Әр тауарды бағасымен шығарып, соңында жалпы соманы шығар.</p>
+      <pre class="snip" data-ru='prices = {"яблоко": 300, "хлеб": 250, "молоко": 450}'>prices = {"алма": 300, "нан": 250, "сүт": 450}</pre>
+      <p class="note mono" style="margin:0" data-ru="Ожидается:<br>яблоко — 300 ₸<br>хлеб — 250 ₸<br>молоко — 450 ₸<br>Итого: 1000 ₸">Күтілетін нәтиже:<br>алма — 300 ₸<br>нан — 250 ₸<br>сүт — 450 ₸<br>Барлығы: 1000 ₸</p>
+    </div>
+    <div class="card" style="border-top:5px solid #3B74CB">
+      <div class="chips"><span class="chip">🟡 <span data-ru="среднее">орташа</span></span><span class="chip">3 <span data-ru="балла">ұпай</span></span></div>
+      <h3 style="margin-top:10px" data-ru="2. Функция-оценщик">2. Бағалаушы функция</h3>
+      <p data-ru="Напиши функцию <code>grade(score)</code>, которая <b>возвращает</b> (return, не print!): 9–10 → «отлично», 6–8 → «хорошо», меньше 6 → «надо повторить». Проверь на 10, 7 и 3.">Мынаны <b>қайтаратын</b> (return, print емес!) <code>grade(score)</code> функциясын жаз: 9–10 → «өте жақсы», 6–8 → «жақсы», 6-дан аз → «қайталау керек». 10, 7 және 3-пен тексер.</p>
+      <pre class="snip" data-ru='print(grade(10))   # отлично
+print(grade(7))    # хорошо
+print(grade(3))    # надо повторить'>print(grade(10))   # өте жақсы
+print(grade(7))    # жақсы
+print(grade(3))    # қайталау керек</pre>
+    </div>
+    <div class="card" style="border-top:5px solid var(--c3)">
+      <div class="chips"><span class="chip">🔴 <span data-ru="сложное">қиын</span></span><span class="chip">4 <span data-ru="балла">ұпай</span></span></div>
+      <h3 style="margin-top:10px" data-ru="3. Мини-бот погоды">3. Ауа райы мини-боты</h3>
+      <p data-ru="Бот в цикле читает сообщения, пока не напишут «стоп». Если в сообщении есть слово «дождь» — «Возьми зонт ☂️», «снег» — «Надень шапку 🧣», «солнце» — «Не забудь кепку 🧢». Иначе — «Не понял 🤔». Ответы храни в <b>словаре</b>.">Бот циклда «стоп» деп жазылғанша хабарламаларды оқиды. Хабарламада «жаңбыр» сөзі болса — «Қолшатыр ал ☂️», «қар» — «Бөрік ки 🧣», «күн» — «Кепкаңды ұмытпа 🧢». Әйтпесе — «Түсінбедім 🤔». Жауаптарды <b>сөздікте</b> сақта.</p>
+      <p class="note" style="margin:0" data-ru="Подсказка: <code>while True</code>, <code>break</code>, <code>for word in ...</code>, <code>in</code>">Кеңес: <code>while True</code>, <code>break</code>, <code>for word in ...</code>, <code>in</code></p>
+    </div>
+  </div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center"><button data-toggle="cpSol" data-ru="👩‍🏫 Решения (только для учителя)">👩‍🏫 Шешімдер (тек мұғалімге)</button><span class="note" data-ru="Критерии: работает без ошибок — половина баллов; правильный результат и аккуратный код — полный балл.">Критерийлер: қатесіз іске қосылады — ұпайдың жартысы; дұрыс нәтиже және ұқыпты код — толық ұпай.</span></div>
+  <div class="ans" id="cpSol"><div class="g4" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))"><div class="ed" data-file="task1.py"></div><div class="ed" data-file="task2.py"></div><div class="ed" data-file="task3.py"></div></div></div>
+</div>
+</section>
+
+<section class="slide" data-title="Үй тапсырмасы" data-title-ru="Домашнее задание" data-min="2" data-time="58–60" data-plan-kk="Үй тапсырмасы" data-plan-ru="Домашнее задание">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em>58–60</em><span data-ru="итоги">қорытынды</span></div>
+    <h2 data-ru="🏆 Квиз-бот готов — это результат № 2!">🏆 Квиз-бот дайын — бұл № 2 нәтиже!</h2>
+    <div class="chk">
+      <label><input type="checkbox"><span data-ru="Структура: данные → функции → главный цикл">Құрылым: деректер → функциялар → басты цикл</span></label>
+      <label><input type="checkbox"><span data-ru="Меню на <code>while True</code> + <code>break</code>">Мәзір <code>while True</code> + <code>break</code> арқылы</span></label>
+      <label><input type="checkbox"><span data-ru="Чат-бот: ключевые слова в словаре + <code>in</code>">Чат-бот: сөздіктегі кілт сөздер + <code>in</code></span></label>
+      <label><input type="checkbox"><span data-ru="★ Файл: <code>open</code>, <code>read</code>, <code>write</code>">★ Файл: <code>open</code>, <code>read</code>, <code>write</code></span></label>
+    </div>
+    <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 9 · 25 декабря</b> — начинаем веб: HTML и Copilot 🌐">Келесі сабақ: <b>9-сабақ · 25 желтоқсан</b> — веб бастаймыз: HTML және Copilot 🌐</p>
+  </div>
+  <div class="card">
+    <h3 data-ru="🏠 Домашнее задание">🏠 Үй тапсырмасы</h3>
+    <p data-ru="<b>1. Тест на людях.</b> Дай свой квиз-бот пройти <b>3 людям</b> (родные, друзья). Запиши, где они запутались или что сломалось, и <b>исправь</b>."><b>1. Адамдарда тексеру.</b> Квиз-ботыңды <b>3 адамға</b> өткіз (туыстар, достар). Олар қай жерде шатасқанын немесе не бұзылғанын жазып ал да, <b>түзет</b>.</p>
+    <p data-ru="<b>2. GitHub в VS Code (5 минут)</b> — пригодится уже на следующем уроке:"><b>2. VS Code-та GitHub (5 минут)</b> — келесі сабақта-ақ керек болады:</p>
+    <ol style="margin:0;padding-left:22px;line-height:1.8" data-ru="<li>Открой VS Code</li><li>Слева внизу — иконка человечка <b>Accounts</b></li><li>Нажми <b>Sign in with GitHub</b> (или «Войти, чтобы синхронизировать параметры»)</li><li>Браузер откроет GitHub — войди и нажми <b>Authorize</b></li><li>Вернись в VS Code: под иконкой должен быть твой ник ✅</li>"><li>VS Code-ты аш</li><li>Сол жақ төменде — <b>Accounts</b> адамша белгісі</li><li><b>Sign in with GitHub</b> бас</li><li>Браузер GitHub-ты ашады — кіріп, <b>Authorize</b> бас</li><li>VS Code-қа орал: белгінің астында сенің никың болуы керек ✅</li></ol>
+    <p class="note" style="margin-top:10px" data-ru="Нет аккаунта GitHub? Создай на github.com дома вместе с родителями.">GitHub аккаунтың жоқ па? Үйде ата-анаңмен бірге github.com-да жаса.</p>
   </div>
 </div>
 </section>
@@ -1789,11 +1966,11 @@ R(()=>{
 });
 
 /* ---------- lessons & timeline ---------- */
-const READY={1:'l1',2:'l2',3:'l3',4:'l4',5:'l5',6:'l6',7:'l7'};
+const READY={1:'l1',2:'l2',3:'l3',4:'l4',5:'l5',6:'l6',7:'l7',8:'l8'};
 const BL=[[{kk:'Кодты қолмен',ru:'Код руками'},'1–6 · Python','var(--c1)'],[{kk:'Python-жоба және веб',ru:'Python-проект и веб'},'7–12 · HTML, CSS, JS','#3B74CB'],[{kk:'AI және Telegram-бот',ru:'AI и Telegram-бот'},'13–18 · LLM, API','var(--c2)'],[{kk:'Vibe coding және бітіру',ru:'Vibe coding и выпускной'},'19–24 · MVP, Demo Day','var(--c3)']];
 const T=[
 ['Сәлем, код: print, input, айнымалы','Привет, код: print, input, переменные'],['Ақша санаймыз: типтер мен арифметика','Считаем деньги: типы и арифметика'],['Айырықтар: if / elif / else','Развилки: if / elif / else'],['Санды тап: while және кездейсоқтық','Угадай число: while и случайность'],['Тізімдер мен қайталау: for','Списки и повторы: for'],['Өз командаларың: функциялар','Свои команды: функции'],
-['Квиз үшін деректер: сөздіктер','Данные для квиза: словари'],['Квиз-бот','Квиз-бот'],['HTML + Copilot','HTML + Copilot'],['CSS: стиль','CSS: стили'],['JavaScript','JavaScript'],['Портфолио-сайт, GitHub Pages','Сайт-портфолио, GitHub Pages'],
+['Квиз үшін деректер: сөздіктер','Данные для квиза: словари'],['Консольдегі квиз-бот · № 1 чекпойнт','Квиз-бот в консоли · Чекпойнт № 1'],['HTML + Copilot','HTML + Copilot'],['CSS: стиль','CSS: стили'],['JavaScript','JavaScript'],['Портфолио-сайт, GitHub Pages','Сайт-портфолио, GitHub Pages'],
 ['LLM қалай жұмыс істейді, Teachable Machine','Как работает LLM, Teachable Machine'],['Промптинг','Промптинг'],['Telegram-бот негіздері','Основы Telegram-бота'],['AI бар Telegram-бот','Telegram-бот с AI'],['API және fetch','API и fetch'],['Қателерді жөндеу','Отладка'],
 ['Техникалық тапсырма, vibe coding','ТЗ и vibe coding'],['Веб-қосымша','Веб-приложение'],['Итерациялар','Итерации'],['Тестілеу','Тестирование'],['MVP және қорғауға дайындық','MVP и подготовка к защите'],['Бітіру және Demo Day','Выпускной и Demo Day']
 ].map(([kk,ru])=>({kk,ru}));
@@ -1808,7 +1985,7 @@ R(()=>{
   $('#tl').innerHTML=BL.map((b,r)=>`<div class="row" style="--bc:${b[2]}"><h3>${L(b[0])}<small>${b[1]}</small></h3><div class="nodes">`+
     T.slice(r*6,r*6+6).map((t,j)=>{const n=r*6+j+1;return `<button class="nd${PROJ.includes(n)?' p':''}${READY[n]?' av':''}" data-n="${n}"><b>${n}</b>${esc(L(t))}</button>`}).join('')+'</div></div>').join('');
   tlShow(tlSel);
-  $('#lessonCards').innerHTML=[1,2,3,4,5,6,7,8].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
+  $('#lessonCards').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
     return READY[n]?`<a class="lc" href="#${READY[n]}-1"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d}</small></a>`
     :`<div class="lc soon"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d} · ${L(UI.soon)}</small></div>`}).join('');
 });
@@ -2639,6 +2816,246 @@ else:
     print("📚 Перечитай тему")`}
 });
 
+Object.assign(CODE,{
+'quizbot.py':{kk:`# ===== 1. ДЕРЕКТЕР =====
+QUIZ = [
+    {"q": "Қазақстанның астанасы?", "a": "астана"},
+    {"q": "7 * 8 = ?", "a": "56"},
+    {"q": "Бір аптада неше күн?", "a": "7"},
+    {"q": "Python-да экранға шығару командасы?", "a": "print"},
+    {"q": "Ең үлкен мұхит?", "a": "тынық"},
+    {"q": "100 // 7 = ?", "a": "14"},
+]
+CHAT = {
+    "сәлем": "Сәлем! Квиз ойнағың келе ме? 😊",
+    "қалайсың": "Жақсы! Мен — бот, мен үшін әр күн жақсы 🤖",
+    "атың": "Менің атым — КвизБот",
+    "рахмет": "Оқасы жоқ! 🙌",
+}
+MAX_TRIES = 2
+
+# ===== 2. ФУНКЦИЯЛАР =====
+def ask(item):
+    for t in range(MAX_TRIES):
+        answer = input(item["q"] + " ").strip().lower()
+        if answer == item["a"]:
+            print("✅ Дұрыс!")
+            return 1
+        print("❌ Жоқ, тағы көр")
+    print(f"Дұрыс жауап: {item['a']}")
+    return 0
+
+def title(score):
+    if score == len(QUIZ):
+        return "🏆 Квиз-шебер"
+    elif score >= len(QUIZ) // 2:
+        return "🥈 Білгір"
+    else:
+        return "🌱 Жаңадан бастаушы"
+
+def play_quiz():
+    score = 0
+    for item in QUIZ:
+        score = score + ask(item)
+    print(f"Нәтиже: {score} / {len(QUIZ)} — {title(score)}")
+    return score
+
+def chat():
+    print("Сөйлесейік! Шығу үшін «стоп» деп жаз.")
+    while True:
+        text = input("Сен: ").strip().lower()
+        if text == "стоп":
+            break
+        reply = "Түсінбедім 🤔 Басқаша жазып көр"
+        for word in CHAT:
+            if word in text:
+                reply = CHAT[word]
+        print("Бот:", reply)
+
+# ===== 3. БАСТЫ ЦИКЛ =====
+best = 0
+while True:
+    print("\\n=== КВИЗ-БОТ ===")
+    print("1 — Квиз  2 — Сөйлесу  0 — Шығу")
+    choice = input("Таңда: ")
+    if choice == "1":
+        score = play_quiz()
+        if score > best:
+            best = score
+            print(f"★ Жаңа рекорд: {best}")
+    elif choice == "2":
+        chat()
+    elif choice == "0":
+        print("Сау бол! 👋")
+        break
+    else:
+        print("Ондай пункт жоқ")`,ru:`# ===== 1. ДАННЫЕ =====
+QUIZ = [
+    {"q": "Столица Казахстана?", "a": "астана"},
+    {"q": "7 * 8 = ?", "a": "56"},
+    {"q": "Сколько дней в неделе?", "a": "7"},
+    {"q": "Команда Python для вывода на экран?", "a": "print"},
+    {"q": "Самый большой океан?", "a": "тихий"},
+    {"q": "100 // 7 = ?", "a": "14"},
+]
+CHAT = {
+    "привет": "Привет! Хочешь сыграть в квиз? 😊",
+    "как дела": "Отлично! Я бот, для меня каждый день хороший 🤖",
+    "зовут": "Меня зовут КвизБот",
+    "спасибо": "Пожалуйста! 🙌",
+}
+MAX_TRIES = 2
+
+# ===== 2. ФУНКЦИИ =====
+def ask(item):
+    for t in range(MAX_TRIES):
+        answer = input(item["q"] + " ").strip().lower()
+        if answer == item["a"]:
+            print("✅ Верно!")
+            return 1
+        print("❌ Нет, попробуй ещё")
+    print(f"Правильный ответ: {item['a']}")
+    return 0
+
+def title(score):
+    if score == len(QUIZ):
+        return "🏆 Квиз-мастер"
+    elif score >= len(QUIZ) // 2:
+        return "🥈 Знаток"
+    else:
+        return "🌱 Новичок"
+
+def play_quiz():
+    score = 0
+    for item in QUIZ:
+        score = score + ask(item)
+    print(f"Результат: {score} / {len(QUIZ)} — {title(score)}")
+    return score
+
+def chat():
+    print("Давай поболтаем! Для выхода напиши «стоп».")
+    while True:
+        text = input("Ты: ").strip().lower()
+        if text == "стоп":
+            break
+        reply = "Не понял 🤔 Попробуй по-другому"
+        for word in CHAT:
+            if word in text:
+                reply = CHAT[word]
+        print("Бот:", reply)
+
+# ===== 3. ГЛАВНЫЙ ЦИКЛ =====
+best = 0
+while True:
+    print("\\n=== КВИЗ-БОТ ===")
+    print("1 — Квиз  2 — Поболтать  0 — Выход")
+    choice = input("Выбери: ")
+    if choice == "1":
+        score = play_quiz()
+        if score > best:
+            best = score
+            print(f"★ Новый рекорд: {best}")
+    elif choice == "2":
+        chat()
+    elif choice == "0":
+        print("Пока! 👋")
+        break
+    else:
+        print("Такого пункта нет")`},
+'record.py':{kk:`def load_record():
+    try:
+        with open("record.txt") as f:
+            return int(f.read())
+    except FileNotFoundError:
+        return 0
+
+def save_record(score):
+    with open("record.txt", "w") as f:
+        f.write(str(score))
+
+best = load_record()
+print("Қазіргі рекорд:", best)
+save_record(best + 1)
+print("Файлдағы жаңа рекорд:", load_record())`,ru:`def load_record():
+    try:
+        with open("record.txt") as f:
+            return int(f.read())
+    except FileNotFoundError:
+        return 0
+
+def save_record(score):
+    with open("record.txt", "w") as f:
+        f.write(str(score))
+
+best = load_record()
+print("Текущий рекорд:", best)
+save_record(best + 1)
+print("Новый рекорд в файле:", load_record())`},
+'task1.py':{kk:`prices = {"алма": 300, "нан": 250, "сүт": 450}
+
+total = 0
+for item in prices:
+    print(f"{item} — {prices[item]} ₸")
+    total = total + prices[item]
+print(f"Барлығы: {total} ₸")`,ru:`prices = {"яблоко": 300, "хлеб": 250, "молоко": 450}
+
+total = 0
+for item in prices:
+    print(f"{item} — {prices[item]} ₸")
+    total = total + prices[item]
+print(f"Итого: {total} ₸")`},
+'task2.py':{kk:`def grade(score):
+    if score >= 9:
+        return "өте жақсы"
+    elif score >= 6:
+        return "жақсы"
+    else:
+        return "қайталау керек"
+
+print(grade(10))
+print(grade(7))
+print(grade(3))`,ru:`def grade(score):
+    if score >= 9:
+        return "отлично"
+    elif score >= 6:
+        return "хорошо"
+    else:
+        return "надо повторить"
+
+print(grade(10))
+print(grade(7))
+print(grade(3))`},
+'task3.py':{kk:`WEATHER = {
+    "жаңбыр": "Қолшатыр ал ☂️",
+    "қар": "Бөрік ки 🧣",
+    "күн": "Кепкаңды ұмытпа 🧢",
+}
+
+while True:
+    text = input("Сен: ").strip().lower()
+    if text == "стоп":
+        break
+    reply = "Түсінбедім 🤔"
+    for word in WEATHER:
+        if word in text:
+            reply = WEATHER[word]
+    print("Бот:", reply)`,ru:`WEATHER = {
+    "дождь": "Возьми зонт ☂️",
+    "снег": "Надень шапку 🧣",
+    "солнце": "Не забудь кепку 🧢",
+}
+
+while True:
+    text = input("Ты: ").strip().lower()
+    if text == "стоп":
+        break
+    reply = "Не понял 🤔"
+    for word in WEATHER:
+        if word in text:
+            reply = WEATHER[word]
+    print("Бот:", reply)`}
+});
+
 /* ---------- Python (Pyodide) ---------- */
 const PV='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
 const PYINIT=`import js, sys, ast
@@ -2779,6 +3196,7 @@ FLIPS.l4warm=[['print(3 != 3)','False',{kk:'3 тең 3-ке',ru:'3 равно 3'
 FLIPS.l5warm=[['n = 3\nwhile n > 0:\n    n = n - 1\nprint(n)','0',{kk:'n 0 болғанда цикл тоқтады',ru:'при n = 0 цикл остановился'}],['x = 0\nwhile x < 10:\n    x = x + 5\nprint(x)','10',{kk:'0 → 5 → 10',ru:'0 → 5 → 10'}],['while True:\n    break\nprint("ok")','ok',{kk:'break бірден шығарды',ru:'break сразу вывел'}],['import random\nprint(random.randint(7, 7))','7',{kk:'ауқымда бір ғана сан',ru:'в диапазоне одно число'}]];
 FLIPS.l6warm=[['print(["a", "b", "c"][1])','b',{kk:'индекс 0-ден',ru:'индекс с 0'}],['for i in range(2):\n    print("hi")','hi\nhi',{kk:'екі рет',ru:'два раза'}],['x = [1, 2]\nx.append(3)\nprint(len(x))','3',{kk:'append қосты',ru:'append добавил'}],['print("Ерен" in ["Ерен", "Ибрахим"])','True',{kk:'тізімде бар',ru:'есть в списке'}]];
 FLIPS.l7warm=[['def f(x):\n    return x + 1\n\nprint(f(4))','5',{kk:'return 4 + 1',ru:'return 4 + 1'}],['def g():\n    print("A")','',{kk:'ештеңе — шақырылмады!',ru:'ничего — не вызвали!'}],['def s(a, b):\n    return a * b\n\nprint(s(2, 5))','10',{kk:'a = 2, b = 5',ru:'a = 2, b = 5'}],['def h():\n    return 3\n    print("B")\n\nprint(h())','3',{kk:'return-нен кейінгі жол орындалмайды',ru:'строка после return не выполняется'}]];
+FLIPS.l8warm=[['d = {"a": 1, "b": 2}\nprint(d["b"])','2',{kk:'кілт бойынша',ru:'по ключу'}],['print("  Hi ".strip().lower())','hi',{kk:'тазаланды',ru:'почистили'}],['q = [{"a": "7"}]\nprint(q[0]["a"])','7',{kk:'тізім → сөздік → кілт',ru:'список → словарь → ключ'}],['print("сәлем" in "сәлем, бот!")','True',{kk:'сөз жолдың ішінде бар',ru:'слово есть внутри строки'}]];
 $$('[data-flip]').forEach(el=>{const F=FLIPS[el.dataset.flip];
   R(()=>{el.innerHTML=F.map((f,i)=>`<button data-i="${i}" style="white-space:pre-wrap">${esc(f[0])}<small>${lang==='ru'?'нажми →':'бас →'}</small></button>`).join('')});
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=F[+b.dataset.i];
@@ -3326,6 +3744,61 @@ function qzDraw(focus){const Q=QZ[lang],el=$('#qz'),N=Q.length;
     inp.disabled=true;$('#qzGo').disabled=true;setTimeout(()=>{qi++;qzDraw(true)},1400)};
   $('#qzGo').onclick=go;inp.onkeydown=e=>{if(e.key==='Enter')go()}}
 R(()=>{qi=0;qs=0;qlog=[];qzDraw(false)});
+}
+
+/* ---------- lesson 8 components ---------- */
+{
+const ru=()=>lang==='ru';
+/* architecture: three floors highlight code sections */
+const AR=[['data',{kk:'🗄 1. Деректер',ru:'🗄 1. Данные'},{kk:'QUIZ, CHAT, MAX_TRIES — нені сақтаймыз',ru:'QUIZ, CHAT, MAX_TRIES — что храним'},'var(--c1)'],
+          ['func',{kk:'🧩 2. Функциялар',ru:'🧩 2. Функции'},{kk:'ask(), title(), play_quiz(), chat() — не істей аламыз',ru:'ask(), title(), play_quiz(), chat() — что умеем'},'var(--c2)'],
+          ['main',{kk:'🔁 3. Басты цикл',ru:'🔁 3. Главный цикл'},{kk:'while True + мәзір — бәрін басқарады',ru:'while True + меню — управляет всем'},'var(--c3)']];
+let ar='func';
+function arDraw(){
+  $('#arch').innerHTML=AR.map((a,i)=>`<button data-ar="${a[0]}" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid ${a[0]===ar?a[3]:'var(--line)'};background:${a[0]===ar?`color-mix(in srgb,${a[3]} 14%,var(--card))`:'var(--card)'}"><div style="font:700 20px 'Exo 2',Montserrat,sans-serif">${L(a[1])}</div><div class="note" style="font-weight:500">${L(a[2])}</div></button>${i<2?'<div style="text-align:center;font-size:20px;color:var(--mut)">↓</div>':''}`).join('');
+  const lines=L(CODE['quizbot.py']).split('\n');let sec='';
+  const idx={'1.':'data','2.':'func','3.':'main'};
+  $('#archCode').innerHTML=lines.map(l=>{const m=/^# =+ (\d\.)/.exec(l);if(m)sec=idx[m[1]];const on=sec===ar;return `<div style="color:${on?'#E6ECF7':'#4A5280'};${on?'background:#1D2448;':''}padding:0 6px">${esc(l)||'&nbsp;'}</div>`}).join('');
+  const first=[...$('#archCode').children].find(d=>d.style.background);if(first)$('#archCode').scrollTop=first.offsetTop-20}
+$('#arch').addEventListener('click',e=>{const b=e.target.closest('[data-ar]');if(b){ar=b.dataset.ar;arDraw()}});
+R(arDraw);
+
+/* keyword chat-bot */
+const CHATD={kk:{'сәлем':'Сәлем! Квиз ойнағың келе ме? 😊','қалайсың':'Жақсы! Мен — бот, мен үшін әр күн жақсы 🤖','атың':'Менің атым — КвизБот','рахмет':'Оқасы жоқ! 🙌','python':'Python — менің ана тілім 🐍'},
+             ru:{'привет':'Привет! Хочешь сыграть в квиз? 😊','как дела':'Отлично! Я бот, для меня каждый день хороший 🤖','зовут':'Меня зовут КвизБот','спасибо':'Пожалуйста! 🙌','python':'Python — мой родной язык 🐍'}};
+const NO={kk:'Түсінбедім 🤔 Басқаша жазып көр',ru:'Не понял 🤔 Попробуй по-другому'};
+function reply(t){const D=CHATD[lang];let r=L(NO),hit=null;for(const w in D){if(t.includes(w)){r=D[w];hit=w}}return[r,hit]}
+function cbCode(){const D=CHATD[lang];$('#cbCode').textContent=`CHAT = {\n${Object.entries(D).map(([k,v])=>`    "${k}": "${v}",`).join('\n')}\n}\n\nreply = "${L(NO)}"\nfor word in CHAT:\n    if word in text:\n        reply = CHAT[word]`}
+function cbSend(){const raw=$('#cbIn').value;if(!raw.trim()){$('#cbErr').textContent=ru()?'Напиши сообщение':'Хабарлама жаз';return}
+  const t=raw.trim().toLowerCase(),[r,hit]=reply(t),log=$('#cbLog');
+  log.insertAdjacentHTML('beforeend',`<div><span style="color:#8E9AD0">${ru()?'Ты':'Сен'}:</span> ${esc(raw)}</div><div><span style="color:#7CF29A">${ru()?'Бот':'Бот'}:</span> ${esc(r)}</div><div class="hint" style="font-size:13px">${hit?`🔑 ${ru()?'найдено слово':'табылған сөз'}: "${esc(hit)}"`:(ru()?'🔑 ключевое слово не найдено':'🔑 кілт сөз табылмады')}</div>`);
+  log.scrollTop=1e9;$('#cbIn').value=''}
+$('#cbGo').onclick=cbSend;$('#cbIn').onkeydown=e=>{if(e.key==='Enter')cbSend()};$('#cbIn').oninput=()=>$('#cbErr').textContent='';
+$('#cbHints').addEventListener('click',e=>{const b=e.target.closest('[data-cb]');if(b){$('#cbIn').value=b.dataset.cb;cbSend()}});
+R(()=>{cbCode();$('#cbLog').innerHTML=`<span class="ph">${ru()?'Напиши боту что-нибудь…':'Ботқа бірдеңе жаз…'}</span>`;
+  const ex=ru()?['Привет, бот!','Как дела?','Как тебя зовут?','Расскажи анекдот']:['Сәлем, бот!','Қалайсың?','Атың кім?','Анекдот айтшы'];
+  $('#cbHints').innerHTML=ex.map(x=>`<button class="chip" data-cb="${esc(x)}">${esc(x)}</button>`).join('')});
+
+/* quiz-bot demo console (JS version of the Python program) */
+const BQ={kk:[['Қазақстанның астанасы?','астана'],['7 * 8 = ?','56'],['Бір аптада неше күн?','7'],['Python-да экранға шығару командасы?','print']],
+          ru:[['Столица Казахстана?','астана'],['7 * 8 = ?','56'],['Сколько дней в неделе?','7'],['Команда Python для вывода на экран?','print']]};
+let botRun=0;
+async function botMain(){const my=++botRun,box=$('#botCon'),con=makeCon(box);box.innerHTML='';
+  const alive=()=>my===botRun;
+  const P=(t,c)=>{if(alive())con.out(t,c)};
+  const I=p=>new Promise(res=>{if(!alive())return;con.ask(p,res)});
+  const T=ru()?{menu:'1 — Квиз  2 — Поболтать  0 — Выход',pick:'Выбери: ',ok:'✅ Верно!',no:'❌ Нет, попробуй ещё',right:'Правильный ответ',res:'Результат',rec:'★ Новый рекорд',chat:'Давай поболтаем! Для выхода напиши «стоп».',me:'Ты: ',bye:'Пока! 👋',bad:'Такого пункта нет',stop:'стоп'}
+                :{menu:'1 — Квиз  2 — Сөйлесу  0 — Шығу',pick:'Таңда: ',ok:'✅ Дұрыс!',no:'❌ Жоқ, тағы көр',right:'Дұрыс жауап',res:'Нәтиже',rec:'★ Жаңа рекорд',chat:'Сөйлесейік! Шығу үшін «стоп» деп жаз.',me:'Сен: ',bye:'Сау бол! 👋',bad:'Ондай пункт жоқ',stop:'стоп'};
+  const Q=BQ[lang],ttl=s=>s===Q.length?(ru()?'🏆 Квиз-мастер':'🏆 Квиз-шебер'):s>=Q.length/2?(ru()?'🥈 Знаток':'🥈 Білгір'):(ru()?'🌱 Новичок':'🌱 Жаңадан бастаушы');
+  let best=0;
+  while(alive()){P('');P('=== '+(ru()?'КВИЗ-БОТ':'КВИЗ-БОТ')+' ===');P(T.menu);const c=(await I(T.pick)).trim();if(!alive())return;
+    if(c==='1'){let s=0;for(const[q,a]of Q){let got=0;for(let t=0;t<2;t++){const ans=(await I(q+' ')).trim().toLowerCase();if(!alive())return;if(ans===a){P(T.ok);got=1;break}P(T.no)}if(!got)P(`${T.right}: ${a}`);s+=got}
+      P(`${T.res}: ${s} / ${Q.length} — ${ttl(s)}`);if(s>best){best=s;P(`${T.rec}: ${best}`,'hint')}}
+    else if(c==='2'){P(T.chat);while(alive()){const t=(await I(T.me)).trim().toLowerCase();if(!alive())return;if(t===T.stop)break;P((ru()?'Бот: ':'Бот: ')+reply(t)[0])}}
+    else if(c==='0'){P(T.bye);break}
+    else P(T.bad,'er')}}
+$('#botRe').onclick=()=>botMain();
+R(()=>botMain());
 }
 
 /* ---------- language switch & start ---------- */
