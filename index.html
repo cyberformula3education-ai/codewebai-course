@@ -318,7 +318,7 @@ button.chip{min-height:36px}
   <p class="lead" data-ru="★ — проектный урок, ▶ — урок уже готов. Нажми на любой урок.">★ — жоба сабағы, ▶ — сабақ дайын. Кез келген сабақты бас.</p>
   <div class="tl" id="tl"></div>
   <div class="tld card" id="tlDet" aria-live="polite"></div>
-  <p class="note" style="margin-top:10px" data-ru="Темы уроков 9–24 взяты из плана курса и уточняются по ходу подготовки.">9–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
+  <p class="note" style="margin-top:10px" data-ru="Темы уроков 10–24 взяты из плана курса и уточняются по ходу подготовки.">10–24 сабақтардың тақырыптары курс жоспарынан алынған, дайындау барысында нақтыланады.</p>
 </div>
 </section>
 
@@ -1860,6 +1860,7 @@ print(grade(3))    # қайталау керек</pre>
       <label><input type="checkbox"><span data-ru="★ Файл: <code>open</code>, <code>read</code>, <code>write</code>">★ Файл: <code>open</code>, <code>read</code>, <code>write</code></span></label>
     </div>
     <p class="lead" style="margin-top:14px" data-ru="Следующий урок: <b>Урок 9 · 25 декабря</b> — начинаем веб: HTML и Copilot 🌐">Келесі сабақ: <b>9-сабақ · 25 желтоқсан</b> — веб бастаймыз: HTML және Copilot 🌐</p>
+    <button class="pri" data-goto="l9-1" data-ru="Открыть урок 9 →">9-сабақты ашу →</button>
   </div>
   <div class="card">
     <h3 data-ru="🏠 Домашнее задание">🏠 Үй тапсырмасы</h3>
@@ -1867,6 +1868,182 @@ print(grade(3))    # қайталау керек</pre>
     <p data-ru="<b>2. GitHub в VS Code (5 минут)</b> — пригодится уже на следующем уроке:"><b>2. VS Code-та GitHub (5 минут)</b> — келесі сабақта-ақ керек болады:</p>
     <ol style="margin:0;padding-left:22px;line-height:1.8" data-ru="<li>Открой VS Code</li><li>Слева внизу — иконка человечка <b>Accounts</b></li><li>Нажми <b>Sign in with GitHub</b> (или «Войти, чтобы синхронизировать параметры»)</li><li>Браузер откроет GitHub — войди и нажми <b>Authorize</b></li><li>Вернись в VS Code: под иконкой должен быть твой ник ✅</li>"><li>VS Code-ты аш</li><li>Сол жақ төменде — <b>Accounts</b> адамша белгісі</li><li><b>Sign in with GitHub</b> бас</li><li>Браузер GitHub-ты ашады — кіріп, <b>Authorize</b> бас</li><li>VS Code-қа орал: белгінің астында сенің никың болуы керек ✅</li></ol>
     <p class="note" style="margin-top:10px" data-ru="Нет аккаунта GitHub? Создай на github.com дома вместе с родителями.">GitHub аккаунтың жоқ па? Үйде ата-анаңмен бірге github.com-да жаса.</p>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ================= LESSON 9 ================= -->
+<div class="deck" data-deck="l9" data-name="9-сабақ" data-name-ru="Урок 9">
+
+<section class="slide" data-title="9-сабақ · Беттің қаңқасы" data-title-ru="Урок 9 · Скелет страницы">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em data-ru="Урок 9">9-сабақ</em><span data-ru="25 декабря · 50 минут · Начинаем веб 🌐">25 желтоқсан · 50 минут · Веб бастаймыз 🌐</span></div>
+    <h1 data-ru="Скелет страницы 🦴">Беттің қаңқасы 🦴</h1>
+    <p class="lead" data-ru="Из консоли — в браузер! Учим HTML и впервые работаем с AI в паре: AI генерирует, а ты понимаешь и правишь. Результат урока — <b>страница «Обо мне»</b>.">Консольден — браузерге! HTML үйренеміз және алғаш рет AI-мен жұпта жұмыс істейміз: AI жасайды, ал сен түсініп, түзетесің. Сабақтың нәтижесі — <b>«Мен туралы» беті</b>.</p>
+    <div class="card" style="margin-top:16px">
+      <h3 data-ru="Сегодня изучаем">Бүгін үйренеміз</h3>
+      <div class="chips"><span class="chip mono">&lt;h1&gt;–&lt;h3&gt;</span><span class="chip mono">&lt;p&gt;</span><span class="chip mono">&lt;a&gt;</span><span class="chip mono">&lt;img&gt;</span><span class="chip mono">&lt;ul&gt;</span><span class="chip mono">&lt;div&gt;</span><span class="chip mono">&lt;section&gt;</span><span class="chip" data-ru="вложенность">ұя салу</span><span class="chip">Copilot</span></div>
+      <p class="note" style="margin:12px 0 0" data-ru="🤖 Первая генерация с AI. Правило: прежде чем запускать код AI — попроси «объясни каждый тег». Начинаем журнал промптов.">🤖 AI-мен алғашқы генерация. Ереже: AI кодын іске қоспас бұрын — «әр тегті түсіндір» деп сұра. Промпттар журналын бастаймыз.</p>
+    </div>
+  </div>
+  <ol class="plan" data-plan="l9"></ol>
+</div>
+</section>
+
+<section class="slide" data-title="Қайталау: консольден вебке" data-title-ru="Повторение: из консоли в веб" data-min="5" data-time="00–05" data-plan-kk="Қайталау және вебке кіріспе" data-plan-ru="Повторение и вход в веб">
+<div class="wrap">
+  <div class="kick"><em>00–05</em><span data-ru="разминка">жаттығу</span></div>
+  <h2 data-ru="Сайт — как человек 🧍">Сайт — адам сияқты 🧍</h2>
+  <div class="g4" style="margin-bottom:18px">
+    <div class="card" style="border-top:5px solid var(--c1)"><div style="font-size:40px">🦴</div><h3>HTML</h3><p style="margin:0" data-ru="<b>Скелет</b> — что есть на странице: заголовки, текст, картинки, ссылки. <b>Сегодня.</b>"><b>Қаңқа</b> — бетте не бар: тақырыптар, мәтін, суреттер, сілтемелер. <b>Бүгін.</b></p></div>
+    <div class="card" style="border-top:5px solid var(--c2)"><div style="font-size:40px">👕</div><h3>CSS</h3><p style="margin:0" data-ru="<b>Одежда</b> — как это выглядит: цвета, шрифты, расположение. Урок 10."><b>Киім</b> — қалай көрінеді: түстер, қаріптер, орналасу. 10-сабақ.</p></div>
+    <div class="card" style="border-top:5px solid var(--c3)"><div style="font-size:40px">🧠</div><h3>JavaScript</h3><p style="margin:0" data-ru="<b>Мозг</b> — что страница умеет делать: кнопки, игры. Урок 11."><b>Ми</b> — бет не істей алады: батырмалар, ойындар. 11-сабақ.</p></div>
+  </div>
+  <p class="lead" data-ru="Сначала быстро вспомним Python — угадай вывод:">Алдымен Python-ды тез еске түсірейік — нәтижені болжа:</p>
+  <div class="flip" data-flip="l9warm"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Copilot-ты қосу" data-title-ru="Подключаем Copilot" data-min="5" data-time="05–10" data-plan-kk="VS Code-та Copilot-ты қосу" data-plan-ru="Copilot в VS Code">
+<div class="wrap">
+  <div class="kick"><em>05–10</em>Copilot</div>
+  <h2 data-ru="Включаем Copilot в VS Code 🤖">VS Code-та Copilot-ты қосамыз 🤖</h2>
+  <div class="g2">
+    <div class="chk" data-count>
+      <label><input type="checkbox"><span data-ru="<b>1.</b> Extensions (<code>Ctrl + Shift + X</code>) → найди <b>GitHub Copilot</b> → <b>Install</b>"><b>1.</b> Extensions (<code>Ctrl + Shift + X</code>) → <b>GitHub Copilot</b> тап → <b>Install</b></span></label>
+      <label><input type="checkbox"><span data-ru="<b>2.</b> Войди через GitHub (дома ты уже входил ✅)"><b>2.</b> GitHub арқылы кір (үйде кіргенсің ✅)</span></label>
+      <label><input type="checkbox"><span data-ru="<b>3.</b> Справа внизу — значок Copilot без перечёркивания"><b>3.</b> Оң жақ төменде — сызылмаған Copilot белгісі</span></label>
+      <label><input type="checkbox"><span data-ru="<b>4.</b> Создай <code>test.html</code>, напиши <code>&lt;!-- список из трёх фруктов --&gt;</code> и Enter"><b>4.</b> <code>test.html</code> жаса, <code>&lt;!-- үш жемістің тізімі --&gt;</code> деп жазып, Enter бас</span></label>
+      <label><input type="checkbox"><span data-ru="<b>5.</b> Серый текст — подсказка: <code>Tab</code> — принять, <code>Esc</code> — отказаться"><b>5.</b> Сұр мәтін — ұсыныс: <code>Tab</code> — қабылдау, <code>Esc</code> — бас тарту</span></label>
+    </div>
+    <div>
+      <p class="score chkS">0 / 5</p>
+      <div class="card">
+        <h3 data-ru="🤝 Правила работы с AI в блоке 2">🤖 2-блоктағы AI-мен жұмыс ережелері</h3>
+        <p style="margin:0" data-ru="1. AI — <b>напарник</b>, а не автор. Ты отвечаешь за каждую строку.<br>2. <b>Не запускай</b> то, чего не понимаешь: сначала «объясни каждый тег».<br>3. После генерации — <b>обязательно правишь руками</b>.<br>4. Каждый промпт записываешь в <b>журнал промптов</b>.">1. AI — <b>серіктес</b>, автор емес. Әр жол үшін сен жауаптысың.<br>2. Түсінбегеніңді <b>іске қоспа</b>: алдымен «әр тегті түсіндір».<br>3. Генерациядан кейін — <b>міндетті түрде қолмен түзетесің</b>.<br>4. Әр промптты <b>промпттар журналына</b> жазасың.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="HTML тегтері" data-title-ru="Теги HTML" data-min="8" data-time="10–18" data-plan-kk="HTML тегтері" data-plan-ru="Теги HTML">
+<div class="wrap">
+  <div class="kick"><em>10–18</em><span data-ru="теги">тегтер</span></div>
+  <h2 data-ru="Теги — коробки с подписью 🏷">Тегтер — жазуы бар қораптар 🏷</h2>
+  <p class="lead" data-ru="Тег открывается <code>&lt;p&gt;</code> и закрывается <code>&lt;/p&gt;</code>, между ними — содержимое. Нажми на тег — он добавится в код, а справа сразу видно результат.">Тег <code>&lt;p&gt;</code> арқылы ашылып, <code>&lt;/p&gt;</code> арқылы жабылады, арасында — мазмұны. Тегті бас — ол кодқа қосылады, ал нәтиже бірден көрінеді.</p>
+  <div class="g2">
+    <div id="tagGal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px"></div>
+    <div class="hed" id="tagsEd" data-file="tags.html"></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Ұя салу" data-title-ru="Вложенность" data-min="5" data-time="18–23" data-plan-kk="Ұя салу: тег ішіндегі тег" data-plan-ru="Вложенность: тег внутри тега">
+<div class="wrap">
+  <div class="kick"><em>18–23</em><span data-ru="вложенность">ұя салу</span></div>
+  <h2 data-ru="Вложенность — как матрёшка 🪆">Ұя салу — матрешка сияқты 🪆</h2>
+  <div class="g2">
+    <div>
+      <textarea id="nestIn" spellcheck="false" style="width:100%;min-height:200px;font-size:16px;line-height:1.5"></textarea>
+      <div id="nestTree" style="margin-top:10px"></div>
+      <p class="note" style="margin-top:8px" data-ru="Меняй код — схема перерисуется. Правило: <b>что открыли последним — закрываем первым</b>.">Кодты өзгерт — схема қайта сызылады. Ереже: <b>соңғы ашылғанды — бірінші жабамыз</b>.</p>
+    </div>
+    <div class="game" data-sort="l9nest"></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Қолмен: «Мен туралы»" data-title-ru="Руками: «Обо мне»" data-min="10" data-time="23–33" data-plan-kk="Қолмен: «Мен туралы», 3 секция" data-plan-ru="Руками: «Обо мне», 3 секции">
+<div class="wrap">
+  <div class="kick"><em>23–33</em><span data-ru="руками, без AI">қолмен, AI-сыз</span></div>
+  <h2 data-ru="Страница «Обо мне» — руками ✍️">«Мен туралы» беті — қолмен ✍️</h2>
+  <div class="g2">
+    <div class="hed" data-file="about.html" data-h="420"></div>
+    <div>
+      <div class="chk">
+        <label><input type="checkbox"><span data-ru="Создай папку <code>my-site</code> и файл <code>index.html</code> в VS Code"><code>my-site</code> бумасын және <code>index.html</code> файлын VS Code-та жаса</span></label>
+        <label><input type="checkbox"><span data-ru="Напиши <code>!</code> и Enter — VS Code вставит заготовку страницы"><code>!</code> деп жазып, Enter бас — VS Code бет дайындамасын қояды</span></label>
+        <label><input type="checkbox"><span data-ru="Секция 1: <code>&lt;h1&gt;</code> с именем + <code>&lt;p&gt;</code> о себе">1-секция: атың бар <code>&lt;h1&gt;</code> + өзің туралы <code>&lt;p&gt;</code></span></label>
+        <label><input type="checkbox"><span data-ru="Секция 2: <code>&lt;h2&gt;</code> «Мои хобби» + список <code>&lt;ul&gt;</code>">2-секция: <code>&lt;h2&gt;</code> «Менің хоббиім» + <code>&lt;ul&gt;</code> тізімі</span></label>
+        <label><input type="checkbox"><span data-ru="Секция 3: <code>&lt;h2&gt;</code> «Моя мечта» + <code>&lt;p&gt;</code>">3-секция: <code>&lt;h2&gt;</code> «Менің арманым» + <code>&lt;p&gt;</code></span></label>
+        <label><input type="checkbox"><span data-ru="Открой файл в браузере (двойной клик или Live Server)">Файлды браузерде аш (екі рет басу немесе Live Server)</span></label>
+      </div>
+      <p class="note" data-ru="Copilot сейчас <b>выключи</b> (значок справа внизу → Disable) — эту часть пишем сами.">Copilot-ты қазір <b>өшір</b> (оң жақ төмендегі белгі → Disable) — бұл бөлікті өзіміз жазамыз.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="AI жұбы: «Менің жобаларым»" data-title-ru="Пара с AI: «Мои проекты»" data-min="10" data-time="33–43" data-plan-kk="AI «Менің жобаларым» жазады, сен құрылымды өзгертесің" data-plan-ru="AI пишет «Мои проекты», ты меняешь структуру">
+<div class="wrap">
+  <div class="kick"><em>33–43</em><span data-ru="AI генерирует → ты правишь">AI жасайды → сен түзетесің</span></div>
+  <h2 data-ru="Первая генерация в паре с AI 🤝">AI-мен жұптағы алғашқы генерация 🤝</h2>
+  <div class="g2">
+    <div>
+      <p style="margin:0 0 6px"><b>1.</b> <span data-ru="Промпт для Copilot Chat (<code>Ctrl + Alt + I</code>):">Copilot Chat-қа промпт (<code>Ctrl + Alt + I</code>):</span></p>
+      <div class="prompt" id="p9a" data-ru="Создай для моей страницы «Обо мне» секцию «Мои проекты» на HTML: section, h2, три div, в каждом h3 и p. Только HTML, без CSS. Проекты: «Угадай число», «Квиз-бот», «Камень-ножницы-бумага».">Менің «Мен туралы» бетіме HTML-да «Менің жобаларым» секциясын жаса: section, h2, үш div, әрқайсысында h3 және p. Тек HTML, CSS-сіз. Жобаларым: «Санды тап», «Квиз-бот», «Тас-қайшы-қағаз».</div>
+      <p style="margin:12px 0 6px"><b>2.</b> <span data-ru="<b>До запуска</b> — второй промпт:"><b>Іске қоспай тұрып</b> — екінші промпт:</span></p>
+      <div class="prompt" id="p9b" data-ru="Объясни каждый тег в этом коде одним предложением, как 12-летнему.">Бұл кодтағы әр тегті 12 жастағы балаға бір сөйлеммен түсіндір.</div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button data-copy="p9a" data-ru="Копировать промпт 1">1-промптты көшіру</button><button data-copy="p9b" data-ru="Копировать промпт 2">2-промптты көшіру</button></div>
+      <p style="margin:14px 0 6px"><b>3.</b> <span data-ru="Пример того, что выдаст AI:">AI беретін нәтиженің мысалы:</span></p>
+      <div class="hed" data-file="projects.html" data-h="300"></div>
+    </div>
+    <div>
+      <div class="card">
+        <h3 data-ru="✋ 4. Теперь <b>без AI</b> меняешь структуру">✋ 4. Енді <b>AI-сыз</b> құрылымды өзгертесің</h3>
+        <div class="chk" style="margin:0">
+          <label><input type="checkbox"><span data-ru="Поменяй порядок проектов: самый любимый — первым">Жобалардың ретін ауыстыр: ең ұнайтыны — бірінші</span></label>
+          <label><input type="checkbox"><span data-ru="Добавь четвёртый проект сам — скопируй <code>&lt;div&gt;</code> и измени">Төртінші жобаны өзің қос — <code>&lt;div&gt;</code>-ты көшіріп, өзгерт</span></label>
+          <label><input type="checkbox"><span data-ru="В каждом проекте добавь список <code>&lt;ul&gt;</code> «Чему научился»">Әр жобаға «Не үйрендім» <code>&lt;ul&gt;</code> тізімін қос</span></label>
+          <label><input type="checkbox"><span data-ru="Вставь секцию в свою страницу между «Хобби» и «Мечтой»">Секцияны өз бетіңе «Хобби» мен «Арман» арасына қой</span></label>
+        </div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h3 data-ru="📓 Журнал промптов">📓 Промпттар журналы</h3>
+        <div style="display:grid;gap:8px">
+          <input id="jnTool" value="Copilot Chat" aria-label="tool">
+          <textarea id="jnP" rows="2" style="font-family:Montserrat,sans-serif" data-ph-kk="Промпт: не сұрадым" data-ph-ru="Промпт: что я попросил"></textarea>
+          <textarea id="jnC" rows="2" style="font-family:Montserrat,sans-serif" data-ph-kk="Не өзгерттім / не дұрыс болмады" data-ph-ru="Что я изменил / что было не так"></textarea>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="jnAdd" data-ru="Добавить запись">Жазба қосу</button><button id="jnCopy" data-ru="Копировать журнал (Markdown)">Журналды көшіру (Markdown)</button><button id="jnClr" aria-label="clear">🗑</button></div>
+          <div class="err" id="jnErr"></div>
+          <div id="jnList"></div>
+        </div>
+        <p class="note" style="margin:8px 0 0" data-ru="В VS Code создай файл <code>prompts.md</code> и вставляй туда журнал после каждого урока.">VS Code-та <code>prompts.md</code> файлын жасап, әр сабақтан кейін журналды соған қой.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-title="Квиз" data-title-ru="Квиз" data-min="4" data-time="43–47" data-plan-kk="Квиз" data-plan-ru="Квиз">
+<div class="wrap" style="max-width:860px">
+  <div class="kick"><em>43–47</em><span data-ru="квиз">квиз</span></div>
+  <h2 data-ru="Быстрый квиз ⚡">Жылдам квиз ⚡</h2>
+  <div class="game" data-quiz="l9quiz"></div>
+</div>
+</section>
+
+<section class="slide" data-title="Қорытынды және үй тапсырмасы" data-title-ru="Итоги и домашнее задание" data-min="3" data-time="47–50" data-plan-kk="Қорытынды, үй тапсырмасы" data-plan-ru="Итоги, домашка">
+<div class="wrap g2">
+  <div>
+    <div class="kick"><em>47–50</em><span data-ru="итоги">қорытынды</span></div>
+    <h2 data-ru="Что мы сегодня узнали">Бүгін не үйрендік</h2>
+    <div class="chk">
+      <label><input type="checkbox"><span data-ru="HTML — скелет страницы: теги <code>&lt;открыть&gt;</code>…<code>&lt;/закрыть&gt;</code>">HTML — беттің қаңқасы: <code>&lt;ашу&gt;</code>…<code>&lt;/жабу&gt;</code> тегтері</span></label>
+      <label><input type="checkbox"><span data-ru="Заголовки, абзацы, ссылки, картинки, списки, блоки">Тақырыптар, азат жолдар, сілтемелер, суреттер, тізімдер, блоктар</span></label>
+      <label><input type="checkbox"><span data-ru="Вложенность: что открыли последним — закрываем первым">Ұя салу: соңғы ашылғанды — бірінші жабамыз</span></label>
+      <label><input type="checkbox"><span data-ru="С AI: промпт → «объясни каждый тег» → правка руками → журнал">AI-мен: промпт → «әр тегті түсіндір» → қолмен түзету → журнал</span></label>
+    </div>
+    <p class="lead" style="margin-top:14px" data-ru="🎄 Впереди каникулы (28.12–10.01). Следующий урок: <b>Урок 10 · 11 января</b> — CSS: одеваем страницу 👕">🎄 Алда демалыс (28.12–10.01). Келесі сабақ: <b>10-сабақ · 11 қаңтар</b> — CSS: бетті киіндіреміз 👕</p>
+  </div>
+  <div class="card">
+    <h3 data-ru="🏠 Домашка: секция «Контакты» — руками">🏠 Үй тапсырмасы: «Байланыс» секциясы — қолмен</h3>
+    <p data-ru="Добавь в конец страницы секцию <b>«Контакты»</b> со ссылками <code>&lt;a&gt;</code>: GitHub, школа, любимый сайт. <b>Без AI!</b>">Беттің соңына <code>&lt;a&gt;</code> сілтемелері бар <b>«Байланыс»</b> секциясын қос: GitHub, мектеп, сүйікті сайт. <b>AI-сыз!</b></p>
+    <div class="hed" data-file="contacts.html" data-h="260"></div>
+    <p class="note" style="margin-top:10px" data-ru="⭐ Бонус: добавь атрибут <code>target=&quot;_blank&quot;</code>, чтобы ссылка открывалась в новой вкладке. Не пиши на странице свой адрес и телефон — это личные данные!">⭐ Бонус: сілтеме жаңа бетте ашылуы үшін <code>target="_blank"</code> атрибутын қос. Бетке үй мекенжайың мен телефоныңды жазба — бұл жеке деректер!</p>
   </div>
 </div>
 </section>
@@ -1966,11 +2143,11 @@ R(()=>{
 });
 
 /* ---------- lessons & timeline ---------- */
-const READY={1:'l1',2:'l2',3:'l3',4:'l4',5:'l5',6:'l6',7:'l7',8:'l8'};
+const READY={1:'l1',2:'l2',3:'l3',4:'l4',5:'l5',6:'l6',7:'l7',8:'l8',9:'l9'};
 const BL=[[{kk:'Кодты қолмен',ru:'Код руками'},'1–6 · Python','var(--c1)'],[{kk:'Python-жоба және веб',ru:'Python-проект и веб'},'7–12 · HTML, CSS, JS','#3B74CB'],[{kk:'AI және Telegram-бот',ru:'AI и Telegram-бот'},'13–18 · LLM, API','var(--c2)'],[{kk:'Vibe coding және бітіру',ru:'Vibe coding и выпускной'},'19–24 · MVP, Demo Day','var(--c3)']];
 const T=[
 ['Сәлем, код: print, input, айнымалы','Привет, код: print, input, переменные'],['Ақша санаймыз: типтер мен арифметика','Считаем деньги: типы и арифметика'],['Айырықтар: if / elif / else','Развилки: if / elif / else'],['Санды тап: while және кездейсоқтық','Угадай число: while и случайность'],['Тізімдер мен қайталау: for','Списки и повторы: for'],['Өз командаларың: функциялар','Свои команды: функции'],
-['Квиз үшін деректер: сөздіктер','Данные для квиза: словари'],['Консольдегі квиз-бот · № 1 чекпойнт','Квиз-бот в консоли · Чекпойнт № 1'],['HTML + Copilot','HTML + Copilot'],['CSS: стиль','CSS: стили'],['JavaScript','JavaScript'],['Портфолио-сайт, GitHub Pages','Сайт-портфолио, GitHub Pages'],
+['Квиз үшін деректер: сөздіктер','Данные для квиза: словари'],['Консольдегі квиз-бот · № 1 чекпойнт','Квиз-бот в консоли · Чекпойнт № 1'],['Беттің қаңқасы: HTML + Copilot','Скелет страницы: HTML + Copilot'],['CSS: стиль','CSS: стили'],['JavaScript','JavaScript'],['Портфолио-сайт, GitHub Pages','Сайт-портфолио, GitHub Pages'],
 ['LLM қалай жұмыс істейді, Teachable Machine','Как работает LLM, Teachable Machine'],['Промптинг','Промптинг'],['Telegram-бот негіздері','Основы Telegram-бота'],['AI бар Telegram-бот','Telegram-бот с AI'],['API және fetch','API и fetch'],['Қателерді жөндеу','Отладка'],
 ['Техникалық тапсырма, vibe coding','ТЗ и vibe coding'],['Веб-қосымша','Веб-приложение'],['Итерациялар','Итерации'],['Тестілеу','Тестирование'],['MVP және қорғауға дайындық','MVP и подготовка к защите'],['Бітіру және Demo Day','Выпускной и Demo Day']
 ].map(([kk,ru])=>({kk,ru}));
@@ -1985,7 +2162,7 @@ R(()=>{
   $('#tl').innerHTML=BL.map((b,r)=>`<div class="row" style="--bc:${b[2]}"><h3>${L(b[0])}<small>${b[1]}</small></h3><div class="nodes">`+
     T.slice(r*6,r*6+6).map((t,j)=>{const n=r*6+j+1;return `<button class="nd${PROJ.includes(n)?' p':''}${READY[n]?' av':''}" data-n="${n}"><b>${n}</b>${esc(L(t))}</button>`}).join('')+'</div></div>').join('');
   tlShow(tlSel);
-  $('#lessonCards').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
+  $('#lessonCards').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(n=>{const l=lessons[n-1],d=`${fmt(l.d)}, ${dow(l.d)} · 15:00`;
     return READY[n]?`<a class="lc" href="#${READY[n]}-1"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d}</small></a>`
     :`<div class="lc soon"><b>${n}</b><span>${esc(L(T[n-1]))}</span><small>${d} · ${L(UI.soon)}</small></div>`}).join('');
 });
@@ -3056,6 +3233,119 @@ while True:
     print("Бот:", reply)`}
 });
 
+Object.assign(CODE,{
+'tags.html':{kk:`<h1>Мен — Ерен</h1>
+<h2>Менің хоббиім</h2>
+<p>Мен <b>футбол</b> ойнағанды және код жазғанды ұнатамын.</p>
+<ul>
+  <li>Python</li>
+  <li>Minecraft</li>
+</ul>
+<a href="https://github.com">Менің GitHub-ым</a>`,ru:`<h1>Я — Ерен</h1>
+<h2>Мои хобби</h2>
+<p>Я люблю играть в <b>футбол</b> и писать код.</p>
+<ul>
+  <li>Python</li>
+  <li>Minecraft</li>
+</ul>
+<a href="https://github.com">Мой GitHub</a>`},
+'about.html':{kk:`<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Мен туралы</title>
+</head>
+<body>
+  <section>
+    <h1>Сәлем! Мен — Асылжан 👋</h1>
+    <p>Мен 12 жастамын. CyberFormula-да бағдарламалауды үйреніп жүрмін.</p>
+  </section>
+
+  <section>
+    <h2>Менің хоббиім</h2>
+    <ul>
+      <li>Футбол ⚽</li>
+      <li>Ойындар 🎮</li>
+      <li>Python 🐍</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Менің арманым</h2>
+    <p>Өз ойынымды жасап, оны достарыма ойнатқым келеді.</p>
+  </section>
+</body>
+</html>`,ru:`<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Обо мне</title>
+</head>
+<body>
+  <section>
+    <h1>Привет! Я — Асылжан 👋</h1>
+    <p>Мне 12 лет. Учусь программированию в CyberFormula.</p>
+  </section>
+
+  <section>
+    <h2>Мои хобби</h2>
+    <ul>
+      <li>Футбол ⚽</li>
+      <li>Игры 🎮</li>
+      <li>Python 🐍</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Моя мечта</h2>
+    <p>Хочу сделать свою игру и дать поиграть друзьям.</p>
+  </section>
+</body>
+</html>`},
+'projects.html':{kk:`<section>
+  <h2>Менің жобаларым</h2>
+  <div>
+    <h3>🎯 Санды тап</h3>
+    <p>Компьютер 1-ден 100-ге дейін сан ойлайды, оны 7 әрекетте табу керек.</p>
+  </div>
+  <div>
+    <h3>🤖 Квиз-бот</h3>
+    <p>Мәзірі, ұпайлары және сөйлесу режимі бар консольдік бот.</p>
+  </div>
+  <div>
+    <h3>✊ Тас-қайшы-қағаз</h3>
+    <p>Компьютерге қарсы 3 жеңіске дейінгі ойын.</p>
+  </div>
+</section>`,ru:`<section>
+  <h2>Мои проекты</h2>
+  <div>
+    <h3>🎯 Угадай число</h3>
+    <p>Компьютер загадывает число от 1 до 100, его нужно угадать за 7 попыток.</p>
+  </div>
+  <div>
+    <h3>🤖 Квиз-бот</h3>
+    <p>Консольный бот с меню, баллами и режимом «поболтать».</p>
+  </div>
+  <div>
+    <h3>✊ Камень-ножницы-бумага</h3>
+    <p>Игра против компьютера до 3 побед.</p>
+  </div>
+</section>`},
+'contacts.html':{kk:`<section>
+  <h2>Байланыс</h2>
+  <ul>
+    <li><a href="https://github.com/">Менің GitHub-ым</a></li>
+    <!-- Мұнда тағы 2 сілтеме қос: мектеп, сүйікті сайт -->
+  </ul>
+</section>`,ru:`<section>
+  <h2>Контакты</h2>
+  <ul>
+    <li><a href="https://github.com/">Мой GitHub</a></li>
+    <!-- Добавь сюда ещё 2 ссылки: школа, любимый сайт -->
+  </ul>
+</section>`}
+});
+
 /* ---------- Python (Pyodide) ---------- */
 const PV='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
 const PYINIT=`import js, sys, ast
@@ -3197,6 +3487,7 @@ FLIPS.l5warm=[['n = 3\nwhile n > 0:\n    n = n - 1\nprint(n)','0',{kk:'n 0 бо�
 FLIPS.l6warm=[['print(["a", "b", "c"][1])','b',{kk:'индекс 0-ден',ru:'индекс с 0'}],['for i in range(2):\n    print("hi")','hi\nhi',{kk:'екі рет',ru:'два раза'}],['x = [1, 2]\nx.append(3)\nprint(len(x))','3',{kk:'append қосты',ru:'append добавил'}],['print("Ерен" in ["Ерен", "Ибрахим"])','True',{kk:'тізімде бар',ru:'есть в списке'}]];
 FLIPS.l7warm=[['def f(x):\n    return x + 1\n\nprint(f(4))','5',{kk:'return 4 + 1',ru:'return 4 + 1'}],['def g():\n    print("A")','',{kk:'ештеңе — шақырылмады!',ru:'ничего — не вызвали!'}],['def s(a, b):\n    return a * b\n\nprint(s(2, 5))','10',{kk:'a = 2, b = 5',ru:'a = 2, b = 5'}],['def h():\n    return 3\n    print("B")\n\nprint(h())','3',{kk:'return-нен кейінгі жол орындалмайды',ru:'строка после return не выполняется'}]];
 FLIPS.l8warm=[['d = {"a": 1, "b": 2}\nprint(d["b"])','2',{kk:'кілт бойынша',ru:'по ключу'}],['print("  Hi ".strip().lower())','hi',{kk:'тазаланды',ru:'почистили'}],['q = [{"a": "7"}]\nprint(q[0]["a"])','7',{kk:'тізім → сөздік → кілт',ru:'список → словарь → ключ'}],['print("сәлем" in "сәлем, бот!")','True',{kk:'сөз жолдың ішінде бар',ru:'слово есть внутри строки'}]];
+FLIPS.l9warm=[['print("бот" in "Сәлем, бот!")','True',{kk:'сөз жолдың ішінде',ru:'слово внутри строки'}],['for t in range(2):\n    print("try")','try\ntry',{kk:'екі рет',ru:'два раза'}],['while True:\n    break\nprint("end")','end',{kk:'break шығарды',ru:'break вывел'}],['d = {"a": 1}\nprint(d.get("b", 0))','0',{kk:'кілт жоқ → әдепкі мән',ru:'ключа нет → значение по умолчанию'}]];
 $$('[data-flip]').forEach(el=>{const F=FLIPS[el.dataset.flip];
   R(()=>{el.innerHTML=F.map((f,i)=>`<button data-i="${i}" style="white-space:pre-wrap">${esc(f[0])}<small>${lang==='ru'?'нажми →':'бас →'}</small></button>`).join('')});
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=F[+b.dataset.i];
@@ -3245,6 +3536,8 @@ SORTS.l5fw={small:1,title:{kk:'🎮 for ма, while ма?',ru:'🎮 for или w
  items:[[{kk:'Әр оқушыға сәлем айту',ru:'Поздороваться с каждым учеником'},'f',{kk:'тізім белгілі — for',ru:'список известен — for'}],[{kk:'Пароль дұрыс болғанша сұрау',ru:'Спрашивать пароль, пока не верный'},'w',{kk:'қанша рет екені белгісіз — while',ru:'неизвестно сколько раз — while'}],[{kk:'1-ден 10-ға дейін санау',ru:'Посчитать от 1 до 10'},'f',{kk:'range(1, 11)',ru:'range(1, 11)'}],[{kk:'Біреуі 3 рет жеңгенше ойнау',ru:'Играть, пока кто-то не победит 3 раза'},'w',{kk:'оқиғаны күтеміз — while',ru:'ждём события — while'}],[{kk:'Тізімдегі әр ойынды шығару',ru:'Вывести каждую игру из списка'},'f',{kk:'for game in games',ru:'for game in games'}],[{kk:'Пайдаланушы «стоп» жазғанша сұрау',ru:'Спрашивать, пока пользователь не напишет «стоп»'},'w',{kk:'шарт: answer != "стоп"',ru:'условие: answer != "стоп"'}]]};
 SORTS.l7key={small:1,title:{kk:'🎮 Жұмыс істей ме, KeyError ме?',ru:'🎮 Работает или KeyError?'},cats:[['o',{kk:'Жұмыс істейді ✅',ru:'Работает ✅'},'pri'],['k','KeyError 💥','mag']],
  items:[['p = {"name": "Ерен", "age": 12}\np["name"]','o',{kk:'кілт бар',ru:'ключ есть'}],['p = {"name": "Ерен", "age": 12}\np["Name"]','k',{kk:'N — бас әріп, басқа кілт',ru:'N заглавная — другой ключ'}],['p = {"name": "Ерен", "age": 12}\np["score"]','k',{kk:'score кілті жоқ',ru:'ключа score нет'}],['p = {"name": "Ерен", "age": 12}\np.get("score", 0)','o',{kk:'.get() 0 қайтарады',ru:'.get() вернёт 0'}],['p = {"name": "Ерен", "age": 12}\np["name "]','k',{kk:'соңында бос орын бар!',ru:'в конце пробел!'}],['p = {"name": "Ерен", "age": 12}\n"age" in p','o',{kk:'True — тексеру қатесіз',ru:'True — проверка без ошибки'}]]};
+SORTS.l9nest={small:1,title:{kk:'🎮 Дұрыс ұя салынған ба?',ru:'🎮 Правильная вложенность?'},cats:[['y',{kk:'Дұрыс ✅',ru:'Правильно ✅'},'pri'],['n',{kk:'Қате ❌',ru:'Ошибка ❌'},'mag']],
+ items:[['<p><b>Сәлем</b></p>','y',{kk:'b ішінде жабылды, сосын p',ru:'сначала закрыли b, потом p'}],['<p><b>Сәлем</p></b>','n',{kk:'b-ны p-дан бұрын жабу керек',ru:'b нужно закрыть раньше p'}],['<ul>\n  <li>Python</li>\n</ul>','y',{kk:'li — ul-дың ішінде',ru:'li — внутри ul'}],['<h1>Тақырып<h1>','n',{kk:'жабатын тегте / жоқ',ru:'в закрывающем теге нет /'}],['<section>\n  <h2>Хобби</h2>\n  <p>...</p>\n</section>','y',{kk:'h2 мен p — section ішінде',ru:'h2 и p — внутри section'}],['<a href="https://github.com">GitHub','n',{kk:'</a> жабылмаған',ru:'не закрыт </a>'}],['<img src="cat.png" alt="мысық">','y',{kk:'img жабылмайды — бұл дұрыс',ru:'img не закрывается — это нормально'}]]};
 $$('[data-sort]').forEach(el=>{const G=SORTS[el.dataset.sort];let i=0,sc=0,lock=false;
   const draw=()=>{const done=i>=G.items.length;
     el.innerHTML=`<h3>${L(G.title)}</h3><div class="big" style="${G.small?'font-size:clamp(17px,1.7vw,22px);text-align:left;white-space:pre-wrap;line-height:1.5':'font-size:clamp(32px,4.6vw,58px)'}">${done?`${sc} / ${G.items.length}`:esc(L(G.items[i][0]))}</div>
@@ -3319,6 +3612,13 @@ QUIZ.l7quiz={q:[
   Q({kk:'Нәтижесі қандай?',ru:'Какой результат?'},['"Hi"','" Hi "','"hi"'],0,{kk:'strip шеттегі бос орындарды алады.',ru:'strip убирает пробелы по краям.'},'"  Hi  ".strip()'),
   Q({kk:'Нәтижесі қандай?',ru:'Какой результат?'},['"HELLO"','"hello"','"Hello"'],1,{kk:'lower — бәрі кіші әріппен.',ru:'lower — все буквы маленькие.'},'"HeLLo".lower()'),
   Q({kk:'Не шығады?',ru:'Что выведет?'},['2+2','4','q'],1,{kk:'quiz[0] — сөздік, ["a"] — жауап.',ru:'quiz[0] — словарь, ["a"] — ответ.'},'quiz = [{"q": "2+2?", "a": "4"}]\nprint(quiz[0]["a"])')]};
+QUIZ.l9quiz={q:[
+  Q({kk:'HTML не үшін керек?',ru:'Для чего нужен HTML?'},[{kk:'Беттің қаңқасы — мазмұны мен құрылымы',ru:'Скелет страницы — содержимое и структура'},{kk:'Түстер мен қаріптер',ru:'Цвета и шрифты'},{kk:'Батырмалар мен ойындар',ru:'Кнопки и игры'}],0,{kk:'Түстер — CSS, ойындар — JavaScript.',ru:'Цвета — CSS, игры — JavaScript.'}),
+  Q({kk:'Ең үлкен, басты тақырып қай тег?',ru:'Какой тег — самый главный заголовок?'},['<h3>','<h1>','<p>'],1,{kk:'h1 — ең маңызды тақырып.',ru:'h1 — самый важный заголовок.'}),
+  Q({kk:'Сілтеме қай тегпен жасалады?',ru:'Каким тегом делают ссылку?'},['<link>','<a>','<href>'],1,{kk:'<code>&lt;a href="..."&gt;мәтін&lt;/a&gt;</code>',ru:'<code>&lt;a href="..."&gt;текст&lt;/a&gt;</code>'}),
+  Q({kk:'&lt;img&gt; тегінде суреттің адресі қай атрибутта?',ru:'В каком атрибуте &lt;img&gt; адрес картинки?'},['alt','src','href'],1,{kk:'src — қайдан, alt — сипаттама.',ru:'src — откуда, alt — описание.'}),
+  Q({kk:'Қайсысы дұрыс ұя салынған?',ru:'Где правильная вложенность?'},['<p><b>A</p></b>','<p><b>A</b></p>','<b><p>A</b></p>'],1,{kk:'Соңғы ашылғанды бірінші жабамыз.',ru:'Что открыли последним — закрываем первым.'}),
+  Q({kk:'AI HTML кодын берді. Іске қоспас бұрын не істейміз?',ru:'AI выдал HTML-код. Что делаем до запуска?'},[{kk:'Бірден іске қосамыз',ru:'Сразу запускаем'},{kk:'«Әр тегті түсіндір» деп сұраймыз',ru:'Просим «объясни каждый тег»'},{kk:'Кодты өшіреміз',ru:'Удаляем код'}],1,{kk:'Түсінбеген кодты іске қоспаймыз.',ru:'Не запускаем код, который не понимаем.'})]};
 $$('[data-quiz]').forEach(el=>{const G=QUIZ[el.dataset.quiz];let i=0,sc=0;
   const head=()=>G.title?`<h3>${L(G.title)}</h3>`:'';
   const draw=()=>{const N=G.q.length;
@@ -3799,6 +4099,64 @@ async function botMain(){const my=++botRun,box=$('#botCon'),con=makeCon(box);box
     else P(T.bad,'er')}}
 $('#botRe').onclick=()=>botMain();
 R(()=>botMain());
+}
+
+/* ---------- lesson 9 components ---------- */
+{
+const ru=()=>lang==='ru';
+/* live HTML editors */
+const wrapHtml=s=>/<html[\s>]/i.test(s)?s:`<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{font-family:system-ui,sans-serif;padding:14px;line-height:1.5;color:#111}img{max-width:100%}</style></head><body>${s}</body></html>`;
+$$('.hed[data-file]').forEach(ed=>{
+  const f=ed.dataset.file;ed.classList.add('ed');
+  ed.innerHTML=`<div class="tb"><span>${esc(f)} · <span class="hedLive"></span></span><button class="rs" aria-label="reset">↺</button></div><textarea spellcheck="false"${ed.dataset.h?` style="min-height:${ed.dataset.h}px"`:''}></textarea><iframe title="preview" sandbox="" style="display:block;width:100%;height:${Math.max(200,(+ed.dataset.h||240)*0.75)}px;border:0;background:#fff"></iframe>`;
+  const ta=ed.querySelector('textarea'),fr=ed.querySelector('iframe');let t=null;
+  const upd=()=>{clearTimeout(t);t=setTimeout(()=>{fr.srcdoc=wrapHtml(ta.value)},200)};
+  ta.addEventListener('input',upd);
+  ta.addEventListener('keydown',e=>{if(e.key==='Tab'){e.preventDefault();ta.setRangeText('  ',ta.selectionStart,ta.selectionEnd,'end');upd()}});
+  ed.querySelector('.rs').onclick=()=>{ta.value=L(CODE[f]);upd()};
+  ed.hedInsert=s=>{const a=ta.selectionStart??ta.value.length;ta.setRangeText('\n'+s,a,ta.selectionEnd??a,'end');ta.focus({preventScroll:true});upd()};
+  R(()=>{ta.value=L(CODE[f]);ta.rows=Math.min(ta.value.split('\n').length+1,22);ed.querySelector('.hedLive').textContent=ru()?'живой предпросмотр ↓':'тікелей көрініс ↓';upd()});
+});
+
+/* tag gallery */
+const TG=[['h1',{kk:'Басты тақырып (бетте біреу)',ru:'Главный заголовок (один на странице)'},{kk:'<h1>Менің сайтым</h1>',ru:'<h1>Мой сайт</h1>'}],
+ ['h2 · h3',{kk:'Бөлім мен кіші бөлім тақырыбы',ru:'Заголовок раздела и подраздела'},{kk:'<h2>Хобби</h2>\n<h3>Спорт</h3>',ru:'<h2>Хобби</h2>\n<h3>Спорт</h3>'}],
+ ['p',{kk:'Азат жол — қарапайым мәтін',ru:'Абзац — обычный текст'},{kk:'<p>Мен код жазғанды ұнатамын.</p>',ru:'<p>Я люблю писать код.</p>'}],
+ ['a',{kk:'Сілтеме: href — қайда апарады',ru:'Ссылка: href — куда ведёт'},{kk:'<a href="https://github.com">GitHub</a>',ru:'<a href="https://github.com">GitHub</a>'}],
+ ['img',{kk:'Сурет: src — қайдан, alt — сипаттама. Жабылмайды!',ru:'Картинка: src — откуда, alt — описание. Не закрывается!'},{kk:'<img src="https://placehold.co/200x120" alt="Менің суретім">',ru:'<img src="https://placehold.co/200x120" alt="Моя картинка">'}],
+ ['ul · li',{kk:'Тізім және оның элементтері',ru:'Список и его пункты'},{kk:'<ul>\n  <li>Python</li>\n  <li>HTML</li>\n</ul>',ru:'<ul>\n  <li>Python</li>\n  <li>HTML</li>\n</ul>'}],
+ ['div',{kk:'Блок-қорап: элементтерді топтайды',ru:'Блок-коробка: группирует элементы'},{kk:'<div>\n  <h3>Жоба</h3>\n  <p>Сипаттама</p>\n</div>',ru:'<div>\n  <h3>Проект</h3>\n  <p>Описание</p>\n</div>'}],
+ ['section',{kk:'Беттің мағыналы бөлімі',ru:'Смысловой раздел страницы'},{kk:'<section>\n  <h2>Арманым</h2>\n  <p>...</p>\n</section>',ru:'<section>\n  <h2>Мечта</h2>\n  <p>...</p>\n</section>'}],
+ ['b · i',{kk:'Қалың және көлбеу мәтін',ru:'Жирный и курсивный текст'},{kk:'<p><b>Маңызды</b> және <i>көлбеу</i></p>',ru:'<p><b>Важно</b> и <i>курсив</i></p>'}]];
+R(()=>{$('#tagGal').innerHTML=TG.map((t,i)=>`<button data-tg="${i}" style="text-align:left;display:flex;flex-direction:column;gap:4px;padding:10px 12px"><span class="mono" style="font-size:18px;color:var(--c2t)">&lt;${t[0]}&gt;</span><span class="note" style="font-weight:500">${esc(L(t[1]))}</span><span class="chip" style="align-self:flex-start;font-size:12px">+ ${ru()?'в код':'кодқа'}</span></button>`).join('')});
+$('#tagGal').addEventListener('click',e=>{const b=e.target.closest('[data-tg]');if(b)$('#tagsEd').hedInsert(L(TG[+b.dataset.tg][2]))});
+
+/* nesting tree */
+const NEST={kk:'<section>\n  <h2>Менің хоббиім</h2>\n  <ul>\n    <li>Футбол</li>\n    <li><b>Python</b></li>\n  </ul>\n</section>',ru:'<section>\n  <h2>Мои хобби</h2>\n  <ul>\n    <li>Футбол</li>\n    <li><b>Python</b></li>\n  </ul>\n</section>'};
+const COLS=['var(--c1)','var(--c2)','var(--c3)','#3B74CB'];
+function tree(n,d){if(n.nodeType===3){const t=n.textContent.trim();return t?`<span class="chip" style="font-size:13px">“${esc(t.length>24?t.slice(0,24)+'…':t)}”</span>`:''}
+  if(n.nodeType!==1)return'';const c=COLS[d%4],kids=[...n.childNodes].map(k=>tree(k,d+1)).join('');
+  return `<div style="border:2px solid ${c};border-radius:10px;padding:6px 8px;margin:4px 0;background:color-mix(in srgb,${c} 7%,var(--card))"><span class="mono" style="font-weight:600;color:${c};font-size:14px">&lt;${n.tagName.toLowerCase()}&gt;</span> <div style="display:flex;flex-direction:column;gap:2px;padding-left:10px">${kids}</div></div>`}
+function nestDraw(){const doc=new DOMParser().parseFromString($('#nestIn').value,'text/html');$('#nestTree').innerHTML=[...doc.body.childNodes].map(n=>tree(n,0)).join('')||`<span class="note">—</span>`}
+$('#nestIn').addEventListener('input',nestDraw);
+R(()=>{$('#nestIn').value=L(NEST);nestDraw()});
+
+/* prompt journal */
+const JK='cf_journal';
+const jLoad=()=>{try{return JSON.parse(localStorage.getItem(JK)||'[]')}catch(e){return[]}};
+const jSave=a=>{try{localStorage.setItem(JK,JSON.stringify(a))}catch(e){}};
+let jn=jLoad();
+function jnDraw(){
+  $('#jnP').placeholder=$('#jnP').dataset[ru()?'phRu':'phKk'];$('#jnC').placeholder=$('#jnC').dataset[ru()?'phRu':'phKk'];
+  $('#jnList').innerHTML=jn.length?jn.slice().reverse().map(e=>`<div style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px"><div class="note">${esc(e.d)} · ${esc(e.t)}</div><div><b>${ru()?'Промпт':'Промпт'}:</b> ${esc(e.p)}</div>${e.c?`<div><b>${ru()?'Правка':'Түзету'}:</b> ${esc(e.c)}</div>`:''}</div>`).join(''):`<span class="note">${ru()?'Пока нет записей':'Әзірге жазба жоқ'}</span>`}
+$('#jnAdd').onclick=()=>{const p=$('#jnP').value.trim();if(!p){$('#jnErr').textContent=ru()?'Напиши промпт':'Промптты жаз';return}
+  jn.push({d:new Date().toLocaleDateString('ru-RU'),t:$('#jnTool').value.trim()||'AI',p,c:$('#jnC').value.trim()});jSave(jn);$('#jnP').value='';$('#jnC').value='';jnDraw()};
+$('#jnP').oninput=()=>$('#jnErr').textContent='';
+$('#jnCopy').onclick=async()=>{const h=ru()?'| Дата | Инструмент | Промпт | Что изменил |':'| Күні | Құрал | Промпт | Не өзгерттім |';
+  const md=['# '+(ru()?'Журнал промптов':'Промпттар журналы'),'',h,'|---|---|---|---|',...jn.map(e=>`| ${e.d} | ${e.t} | ${e.p.replace(/\|/g,'/')} | ${e.c.replace(/\|/g,'/')} |`)].join('\n');
+  try{await navigator.clipboard.writeText(md);$('#jnCopy').textContent=L(UI.copied)}catch(e){$('#jnCopy').textContent=L(UI.copyNo)}};
+$('#jnClr').onclick=()=>{jn=[];jSave(jn);jnDraw()};
+R(jnDraw);
 }
 
 /* ---------- language switch & start ---------- */
